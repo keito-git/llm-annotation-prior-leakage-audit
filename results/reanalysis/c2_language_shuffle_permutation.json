@@ -1,0 +1,277 @@
+{
+  "purpose": "C2: Language-label shuffle permutation test (B=10,000). Addresses Anzai W6: paper mentions language-shuffle null in sec4 but results were absent. Tests whether directional bias is specifically tied to language identity vs being an arbitrary pattern.",
+  "protocol": {
+    "null_model": "Reference-label shuffle: randomly reassign v_ref labels across languages while keeping v_total(l,m) fixed. Tests whether the observed alignment cos(v_total, v_ref) exceeds chance assignment of language-specific reference directions.",
+    "t_obs": "mean cos(v_total(l,m), v_ref(l)) over pairs in subset",
+    "v_ref": "GoEmotions (p_en_ref.json) reference; v_ref(l) = P_EN - P_native(l)",
+    "n_permutations": 10000,
+    "seed": 42,
+    "correction": "Holm-Bonferroni across all tests in this family",
+    "comparison": "rotation_null results from permutation_results_integrated.json"
+  },
+  "overall_result": {
+    "combined_all_t_obs": 0.43027426254410717,
+    "combined_all_p_shuffle": 9.999000099990002e-05,
+    "combined_all_p_shuffle_adj_holm": 0.0031996800319968005,
+    "combined_all_significant_adj": true,
+    "interpretation": "Significant result under language-shuffle null confirms that the directional bias is specifically tied to the language identity (LLM outputs for high-resource languages systematically align differently with their native distributions than those for low-resource languages)."
+  },
+  "results": [
+    {
+      "t_obs": 0.43027426254410717,
+      "p_value": 9.999000099990002e-05,
+      "n_pairs": 161,
+      "n_permutations": 10000,
+      "test": "combined_all",
+      "p_adj_holm": 0.0031996800319968005
+    },
+    {
+      "t_obs": 0.6768315510722062,
+      "p_value": 9.999000099990002e-05,
+      "n_pairs": 23,
+      "n_permutations": 10000,
+      "test": "combined_Aya-23-35B",
+      "p_adj_holm": 0.0031996800319968005
+    },
+    {
+      "t_obs": 0.4322101355000111,
+      "p_value": 9.999000099990002e-05,
+      "n_pairs": 23,
+      "n_permutations": 10000,
+      "test": "combined_Aya-23-8B",
+      "p_adj_holm": 0.0031996800319968005
+    },
+    {
+      "t_obs": 0.4492629449328048,
+      "p_value": 0.00019998000199980003,
+      "n_pairs": 23,
+      "n_permutations": 10000,
+      "test": "combined_Gemma-2-27B",
+      "p_adj_holm": 0.004199580041995801
+    },
+    {
+      "t_obs": 0.26552117555868976,
+      "p_value": 9.999000099990002e-05,
+      "n_pairs": 23,
+      "n_permutations": 10000,
+      "test": "combined_Gemma-2-9B",
+      "p_adj_holm": 0.0031996800319968005
+    },
+    {
+      "t_obs": 0.432373238340825,
+      "p_value": 9.999000099990002e-05,
+      "n_pairs": 23,
+      "n_permutations": 10000,
+      "test": "combined_Llama-3.1-70B",
+      "p_adj_holm": 0.0031996800319968005
+    },
+    {
+      "t_obs": 0.3898887635685855,
+      "p_value": 9.999000099990002e-05,
+      "n_pairs": 23,
+      "n_permutations": 10000,
+      "test": "combined_Llama-3.1-8B",
+      "p_adj_holm": 0.0031996800319968005
+    },
+    {
+      "t_obs": 0.3658320288356278,
+      "p_value": 9.999000099990002e-05,
+      "n_pairs": 23,
+      "n_permutations": 10000,
+      "test": "combined_Qwen2.5-7B",
+      "p_adj_holm": 0.0031996800319968005
+    },
+    {
+      "t_obs": 0.5599409682171833,
+      "p_value": 9.999000099990002e-05,
+      "n_pairs": 70,
+      "n_permutations": 10000,
+      "test": "combined_all_low",
+      "p_adj_holm": 0.0031996800319968005
+    },
+    {
+      "t_obs": 0.7871175464327931,
+      "p_value": 0.00029997000299970003,
+      "n_pairs": 10,
+      "n_permutations": 10000,
+      "test": "low_Aya-23-35B",
+      "p_adj_holm": 0.0053994600539946005
+    },
+    {
+      "t_obs": 0.5948047358557457,
+      "p_value": 9.999000099990002e-05,
+      "n_pairs": 10,
+      "n_permutations": 10000,
+      "test": "low_Aya-23-8B",
+      "p_adj_holm": 0.0031996800319968005
+    },
+    {
+      "t_obs": 0.6706018179421953,
+      "p_value": 0.07749225077492251,
+      "n_pairs": 10,
+      "n_permutations": 10000,
+      "test": "low_Gemma-2-27B",
+      "p_adj_holm": 0.2511748825117488
+    },
+    {
+      "t_obs": 0.442880410336229,
+      "p_value": 9.999000099990002e-05,
+      "n_pairs": 10,
+      "n_permutations": 10000,
+      "test": "low_Gemma-2-9B",
+      "p_adj_holm": 0.0031996800319968005
+    },
+    {
+      "t_obs": 0.35753594516657106,
+      "p_value": 0.073992600739926,
+      "n_pairs": 10,
+      "n_permutations": 10000,
+      "test": "low_Llama-3.1-70B",
+      "p_adj_holm": 0.2511748825117488
+    },
+    {
+      "t_obs": 0.4448173576311194,
+      "p_value": 0.00019998000199980003,
+      "n_pairs": 10,
+      "n_permutations": 10000,
+      "test": "low_Llama-3.1-8B",
+      "p_adj_holm": 0.004199580041995801
+    },
+    {
+      "t_obs": 0.6218289641556287,
+      "p_value": 0.0164983501649835,
+      "n_pairs": 10,
+      "n_permutations": 10000,
+      "test": "low_Qwen2.5-7B",
+      "p_adj_holm": 0.10078992100789921
+    },
+    {
+      "t_obs": 0.4349256599779481,
+      "p_value": 0.012698730126987301,
+      "n_pairs": 42,
+      "n_permutations": 10000,
+      "test": "combined_all_mid",
+      "p_adj_holm": 0.10078992100789921
+    },
+    {
+      "t_obs": 0.5870078363245127,
+      "p_value": 0.016798320167983202,
+      "n_pairs": 6,
+      "n_permutations": 10000,
+      "test": "mid_Aya-23-35B",
+      "p_adj_holm": 0.10078992100789921
+    },
+    {
+      "t_obs": 0.5432151262100994,
+      "p_value": 0.0086991300869913,
+      "n_pairs": 6,
+      "n_permutations": 10000,
+      "test": "mid_Aya-23-8B",
+      "p_adj_holm": 0.08699130086991301
+    },
+    {
+      "t_obs": 0.4410914455274928,
+      "p_value": 0.4961503849615039,
+      "n_pairs": 6,
+      "n_permutations": 10000,
+      "test": "mid_Gemma-2-27B",
+      "p_adj_holm": 0.4961503849615039
+    },
+    {
+      "t_obs": 0.329651610912794,
+      "p_value": 0.010798920107989201,
+      "n_pairs": 6,
+      "n_permutations": 10000,
+      "test": "mid_Gemma-2-9B",
+      "p_adj_holm": 0.09719028097190281
+    },
+    {
+      "t_obs": 0.45363731894098563,
+      "p_value": 0.007499250074992501,
+      "n_pairs": 6,
+      "n_permutations": 10000,
+      "test": "mid_Llama-3.1-70B",
+      "p_adj_holm": 0.08249175082491751
+    },
+    {
+      "t_obs": 0.5574774871821384,
+      "p_value": 0.012598740125987402,
+      "n_pairs": 6,
+      "n_permutations": 10000,
+      "test": "mid_Llama-3.1-8B",
+      "p_adj_holm": 0.10078992100789921
+    },
+    {
+      "t_obs": 0.13239879474761382,
+      "p_value": 0.0627937206279372,
+      "n_pairs": 6,
+      "n_permutations": 10000,
+      "test": "mid_Qwen2.5-7B",
+      "p_adj_holm": 0.2511748825117488
+    },
+    {
+      "t_obs": 0.24104919949642048,
+      "p_value": 0.00039996000399960006,
+      "n_pairs": 49,
+      "n_permutations": 10000,
+      "test": "combined_all_high",
+      "p_adj_holm": 0.006799320067993201
+    },
+    {
+      "t_obs": 0.5962718846265332,
+      "p_value": 0.00039996000399960006,
+      "n_pairs": 7,
+      "n_permutations": 10000,
+      "test": "high_Aya-23-35B",
+      "p_adj_holm": 0.006799320067993201
+    },
+    {
+      "t_obs": 0.10478500009745707,
+      "p_value": 0.0006999300069993001,
+      "n_pairs": 7,
+      "n_permutations": 10000,
+      "test": "high_Aya-23-8B",
+      "p_adj_holm": 0.008399160083991601
+    },
+    {
+      "t_obs": 0.1400686972668,
+      "p_value": 0.00039996000399960006,
+      "n_pairs": 7,
+      "n_permutations": 10000,
+      "test": "high_Gemma-2-27B",
+      "p_adj_holm": 0.006799320067993201
+    },
+    {
+      "t_obs": -0.0428181044270271,
+      "p_value": 0.00039996000399960006,
+      "n_pairs": 7,
+      "n_permutations": 10000,
+      "test": "high_Gemma-2-9B",
+      "p_adj_holm": 0.006799320067993201
+    },
+    {
+      "t_obs": 0.5210573023610502,
+      "p_value": 0.00019998000199980003,
+      "n_pairs": 7,
+      "n_permutations": 10000,
+      "test": "high_Llama-3.1-70B",
+      "p_adj_holm": 0.004199580041995801
+    },
+    {
+      "t_obs": 0.16777186609620598,
+      "p_value": 0.0004999500049995,
+      "n_pairs": 7,
+      "n_permutations": 10000,
+      "test": "high_Llama-3.1-8B",
+      "p_adj_holm": 0.006799320067993201
+    },
+    {
+      "t_obs": 0.20020775045392414,
+      "p_value": 9.999000099990002e-05,
+      "n_pairs": 7,
+      "n_permutations": 10000,
+      "test": "high_Qwen2.5-7B",
+      "p_adj_holm": 0.0031996800319968005
+    }
+  ]
+}

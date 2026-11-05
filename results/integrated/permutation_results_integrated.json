@@ -1,0 +1,263 @@
+[
+  {
+    "test": "combined_all",
+    "model": "all",
+    "lang": "all_23",
+    "t_obs": 0.43027426254410706,
+    "p_value": 9.999000099990002e-05,
+    "p_adj_holm": 0.0028997100289971005,
+    "n_pairs": 161
+  },
+  {
+    "test": "combined_Qwen2.5-7B",
+    "model": "Qwen2.5-7B",
+    "lang": "all_23",
+    "t_obs": 0.3658320288356278,
+    "p_value": 9.999000099990002e-05,
+    "p_adj_holm": 0.0028997100289971005,
+    "n_pairs": 23
+  },
+  {
+    "test": "high_Qwen2.5-7B",
+    "model": "Qwen2.5-7B",
+    "lang": "high",
+    "t_obs": 0.20020775045392414,
+    "p_value": 0.10378962103789621,
+    "p_adj_holm": 0.6227377262273772,
+    "n_pairs": 7
+  },
+  {
+    "test": "mid_Qwen2.5-7B",
+    "model": "Qwen2.5-7B",
+    "lang": "mid",
+    "t_obs": 0.13239879474761382,
+    "p_value": 0.21387861213878612,
+    "p_adj_holm": 0.7663233676632337,
+    "n_pairs": 6
+  },
+  {
+    "test": "low_Qwen2.5-7B",
+    "model": "Qwen2.5-7B",
+    "lang": "low",
+    "t_obs": 0.6218289641556287,
+    "p_value": 9.999000099990002e-05,
+    "p_adj_holm": 0.0028997100289971005,
+    "n_pairs": 10
+  },
+  {
+    "test": "combined_Llama-3.1-8B",
+    "model": "Llama-3.1-8B",
+    "lang": "all_23",
+    "t_obs": 0.38988876356858543,
+    "p_value": 9.999000099990002e-05,
+    "p_adj_holm": 0.0028997100289971005,
+    "n_pairs": 23
+  },
+  {
+    "test": "high_Llama-3.1-8B",
+    "model": "Llama-3.1-8B",
+    "lang": "high",
+    "t_obs": 0.16777186609620598,
+    "p_value": 0.1476852314768523,
+    "p_adj_holm": 0.7384261573842615,
+    "n_pairs": 7
+  },
+  {
+    "test": "mid_Llama-3.1-8B",
+    "model": "Llama-3.1-8B",
+    "lang": "mid",
+    "t_obs": 0.5574774871821384,
+    "p_value": 0.0004999500049995,
+    "p_adj_holm": 0.0064993500649935,
+    "n_pairs": 6
+  },
+  {
+    "test": "low_Llama-3.1-8B",
+    "model": "Llama-3.1-8B",
+    "lang": "low",
+    "t_obs": 0.4448173576311194,
+    "p_value": 0.00039996000399960006,
+    "p_adj_holm": 0.005999400059994001,
+    "n_pairs": 10
+  },
+  {
+    "test": "combined_Gemma-2-9B",
+    "model": "Gemma-2-9B",
+    "lang": "all_23",
+    "t_obs": 0.2655211755586898,
+    "p_value": 0.0005999400059994001,
+    "p_adj_holm": 0.007199280071992801,
+    "n_pairs": 23
+  },
+  {
+    "test": "high_Gemma-2-9B",
+    "model": "Gemma-2-9B",
+    "lang": "high",
+    "t_obs": -0.0428181044270271,
+    "p_value": 0.6051394860513949,
+    "p_adj_holm": 0.7663233676632337,
+    "n_pairs": 7
+  },
+  {
+    "test": "mid_Gemma-2-9B",
+    "model": "Gemma-2-9B",
+    "lang": "mid",
+    "t_obs": 0.329651610912794,
+    "p_value": 0.022797720227977204,
+    "p_adj_holm": 0.15958404159584041,
+    "n_pairs": 6
+  },
+  {
+    "test": "low_Gemma-2-9B",
+    "model": "Gemma-2-9B",
+    "lang": "low",
+    "t_obs": 0.442880410336229,
+    "p_value": 0.00039996000399960006,
+    "p_adj_holm": 0.005999400059994001,
+    "n_pairs": 10
+  },
+  {
+    "test": "combined_Aya-23-8B",
+    "model": "Aya-23-8B",
+    "lang": "all_23",
+    "t_obs": 0.4322101355000111,
+    "p_value": 9.999000099990002e-05,
+    "p_adj_holm": 0.0028997100289971005,
+    "n_pairs": 23
+  },
+  {
+    "test": "high_Aya-23-8B",
+    "model": "Aya-23-8B",
+    "lang": "high",
+    "t_obs": 0.10478500009745707,
+    "p_value": 0.25837416258374163,
+    "p_adj_holm": 0.7663233676632337,
+    "n_pairs": 7
+  },
+  {
+    "test": "mid_Aya-23-8B",
+    "model": "Aya-23-8B",
+    "lang": "mid",
+    "t_obs": 0.5432151262100994,
+    "p_value": 0.0006999300069993001,
+    "p_adj_holm": 0.007699230076992301,
+    "n_pairs": 6
+  },
+  {
+    "test": "low_Aya-23-8B",
+    "model": "Aya-23-8B",
+    "lang": "low",
+    "t_obs": 0.5948047358557457,
+    "p_value": 9.999000099990002e-05,
+    "p_adj_holm": 0.0028997100289971005,
+    "n_pairs": 10
+  },
+  {
+    "test": "combined_Gemma-2-27B",
+    "model": "Gemma-2-27B",
+    "lang": "all_23",
+    "t_obs": 0.4492629449328048,
+    "p_value": 9.999000099990002e-05,
+    "p_adj_holm": 0.0028997100289971005,
+    "n_pairs": 23
+  },
+  {
+    "test": "high_Gemma-2-27B",
+    "model": "Gemma-2-27B",
+    "lang": "high",
+    "t_obs": 0.1400686972668,
+    "p_value": 0.19158084191580843,
+    "p_adj_holm": 0.7663233676632337,
+    "n_pairs": 7
+  },
+  {
+    "test": "mid_Gemma-2-27B",
+    "model": "Gemma-2-27B",
+    "lang": "mid",
+    "t_obs": 0.4410914455274928,
+    "p_value": 0.0037996200379962005,
+    "p_adj_holm": 0.030396960303969604,
+    "n_pairs": 6
+  },
+  {
+    "test": "low_Gemma-2-27B",
+    "model": "Gemma-2-27B",
+    "lang": "low",
+    "t_obs": 0.6706018179421953,
+    "p_value": 9.999000099990002e-05,
+    "p_adj_holm": 0.0028997100289971005,
+    "n_pairs": 10
+  },
+  {
+    "test": "combined_Aya-23-35B",
+    "model": "Aya-23-35B",
+    "lang": "all_23",
+    "t_obs": 0.6768315510722062,
+    "p_value": 9.999000099990002e-05,
+    "p_adj_holm": 0.0028997100289971005,
+    "n_pairs": 23
+  },
+  {
+    "test": "high_Aya-23-35B",
+    "model": "Aya-23-35B",
+    "lang": "high",
+    "t_obs": 0.5962718846265332,
+    "p_value": 9.999000099990002e-05,
+    "p_adj_holm": 0.0028997100289971005,
+    "n_pairs": 7
+  },
+  {
+    "test": "mid_Aya-23-35B",
+    "model": "Aya-23-35B",
+    "lang": "mid",
+    "t_obs": 0.5870078363245127,
+    "p_value": 9.999000099990002e-05,
+    "p_adj_holm": 0.0028997100289971005,
+    "n_pairs": 6
+  },
+  {
+    "test": "low_Aya-23-35B",
+    "model": "Aya-23-35B",
+    "lang": "low",
+    "t_obs": 0.7871175464327931,
+    "p_value": 9.999000099990002e-05,
+    "p_adj_holm": 0.0028997100289971005,
+    "n_pairs": 10
+  },
+  {
+    "test": "combined_Llama-3.1-70B",
+    "model": "Llama-3.1-70B",
+    "lang": "all_23",
+    "t_obs": 0.4323732383408251,
+    "p_value": 9.999000099990002e-05,
+    "p_adj_holm": 0.0028997100289971005,
+    "n_pairs": 23
+  },
+  {
+    "test": "high_Llama-3.1-70B",
+    "model": "Llama-3.1-70B",
+    "lang": "high",
+    "t_obs": 0.5210573023610502,
+    "p_value": 0.00019998000199980003,
+    "p_adj_holm": 0.0031996800319968005,
+    "n_pairs": 7
+  },
+  {
+    "test": "mid_Llama-3.1-70B",
+    "model": "Llama-3.1-70B",
+    "lang": "mid",
+    "t_obs": 0.45363731894098563,
+    "p_value": 0.0028997100289971,
+    "p_adj_holm": 0.0260973902609739,
+    "n_pairs": 6
+  },
+  {
+    "test": "low_Llama-3.1-70B",
+    "model": "Llama-3.1-70B",
+    "lang": "low",
+    "t_obs": 0.35753594516657106,
+    "p_value": 0.001999800019998,
+    "p_adj_holm": 0.01999800019998,
+    "n_pairs": 10
+  }
+]

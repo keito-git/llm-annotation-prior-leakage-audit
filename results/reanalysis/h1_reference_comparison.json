@@ -1,0 +1,454 @@
+{
+  "overall": {
+    "goemotions": {
+      "reference": "GoEmotions",
+      "n_pairs": 184,
+      "mean_sp": 0.13562,
+      "positive_fraction": "160/184",
+      "wilcoxon_vs0_stat": 695.0,
+      "wilcoxon_vs0_p": 3.347421198560111e-27,
+      "tier_gradient_rho": 0.57078,
+      "tier_gradient_p": 0.004450776447632621,
+      "tier_mean": {
+        "low": 0.19824,
+        "mid": 0.10509,
+        "high": 0.06899
+      },
+      "tier_gradient_significant": true
+    },
+    "brighter_eng": {
+      "reference": "BRIGHTER_eng_native",
+      "n_pairs": 176,
+      "mean_sp": 0.03443,
+      "positive_fraction": "98/176",
+      "wilcoxon_vs0_stat": 5610.0,
+      "wilcoxon_vs0_p": 0.0012926420610165897,
+      "tier_gradient_rho": 0.22293,
+      "tier_gradient_p": 0.31866721310962215,
+      "tier_mean": {
+        "low": 0.04528,
+        "mid": 0.00805,
+        "high": 0.04115
+      },
+      "tier_gradient_significant": false
+    },
+    "hr_centroid": {
+      "reference": "HR_centroid_lto",
+      "n_pairs": 184,
+      "mean_sp": 0.12991,
+      "positive_fraction": "157/184",
+      "wilcoxon_vs0_stat": 1441.0,
+      "wilcoxon_vs0_p": 1.4941158461376304e-22,
+      "tier_gradient_rho": 0.36693,
+      "tier_gradient_p": 0.08502394043605203,
+      "tier_mean": {
+        "low": 0.17914,
+        "mid": 0.07824,
+        "high": 0.10027
+      },
+      "tier_gradient_significant": false
+    }
+  },
+  "per_model": {
+    "Aya-23-35B": {
+      "goemotions": {
+        "reference": "GoEmotions",
+        "n_pairs": 23,
+        "mean_sp": 0.25166,
+        "positive_fraction": "23/23",
+        "wilcoxon_vs0_stat": 0.0,
+        "wilcoxon_vs0_p": 2.384185791015625e-07,
+        "tier_gradient_rho": 0.44901,
+        "tier_gradient_p": 0.031615344997425174,
+        "tier_mean": {
+          "low": 0.38824,
+          "mid": 0.14502,
+          "high": 0.14796
+        },
+        "tier_gradient_significant": true
+      },
+      "brighter_eng": {
+        "reference": "BRIGHTER_eng_native",
+        "n_pairs": 22,
+        "mean_sp": 0.06989,
+        "positive_fraction": "12/22",
+        "wilcoxon_vs0_stat": 59.0,
+        "wilcoxon_vs0_p": 0.027535438537597656,
+        "tier_gradient_rho": 0.07139,
+        "tier_gradient_p": 0.752238420683908,
+        "tier_mean": {
+          "low": 0.06159,
+          "mid": 0.03752,
+          "high": 0.11611
+        },
+        "tier_gradient_significant": false
+      },
+      "hr_centroid": {
+        "reference": "HR_centroid_lto",
+        "n_pairs": 23,
+        "mean_sp": 0.11588,
+        "positive_fraction": "16/23",
+        "wilcoxon_vs0_stat": 50.0,
+        "wilcoxon_vs0_p": 0.006032705307006836,
+        "tier_gradient_rho": 0.19624,
+        "tier_gradient_p": 0.3694986005389009,
+        "tier_mean": {
+          "low": 0.15545,
+          "mid": 0.03335,
+          "high": 0.1301
+        },
+        "tier_gradient_significant": false
+      }
+    },
+    "Aya-23-8B": {
+      "goemotions": {
+        "reference": "GoEmotions",
+        "n_pairs": 23,
+        "mean_sp": 0.16473,
+        "positive_fraction": "20/23",
+        "wilcoxon_vs0_stat": 18.0,
+        "wilcoxon_vs0_p": 6.031990051269531e-05,
+        "tier_gradient_rho": 0.45064,
+        "tier_gradient_p": 0.030927430661583034,
+        "tier_mean": {
+          "low": 0.24271,
+          "mid": 0.17305,
+          "high": 0.04621
+        },
+        "tier_gradient_significant": true
+      },
+      "brighter_eng": {
+        "reference": "BRIGHTER_eng_native",
+        "n_pairs": 22,
+        "mean_sp": 0.01651,
+        "positive_fraction": "11/22",
+        "wilcoxon_vs0_stat": 117.0,
+        "wilcoxon_vs0_p": 0.774528980255127,
+        "tier_gradient_rho": 0.44209,
+        "tier_gradient_p": 0.03938959718792249,
+        "tier_mean": {
+          "low": 0.05521,
+          "mid": -0.01231,
+          "high": -0.01917
+        },
+        "tier_gradient_significant": true
+      },
+      "hr_centroid": {
+        "reference": "HR_centroid_lto",
+        "n_pairs": 23,
+        "mean_sp": 0.20871,
+        "positive_fraction": "20/23",
+        "wilcoxon_vs0_stat": 12.0,
+        "wilcoxon_vs0_p": 1.6689300537109375e-05,
+        "tier_gradient_rho": 0.33649,
+        "tier_gradient_p": 0.11643384271663744,
+        "tier_mean": {
+          "low": 0.31316,
+          "mid": 0.17968,
+          "high": 0.08437
+        },
+        "tier_gradient_significant": false
+      }
+    },
+    "Gemma-2-27B": {
+      "goemotions": {
+        "reference": "GoEmotions",
+        "n_pairs": 23,
+        "mean_sp": 0.09989,
+        "positive_fraction": "18/23",
+        "wilcoxon_vs0_stat": 22.0,
+        "wilcoxon_vs0_p": 0.0001277923583984375,
+        "tier_gradient_rho": 0.60394,
+        "tier_gradient_p": 0.0022759211449243457,
+        "tier_mean": {
+          "low": 0.17286,
+          "mid": 0.06667,
+          "high": 0.02411
+        },
+        "tier_gradient_significant": true
+      },
+      "brighter_eng": {
+        "reference": "BRIGHTER_eng_native",
+        "n_pairs": 22,
+        "mean_sp": 0.01389,
+        "positive_fraction": "9/22",
+        "wilcoxon_vs0_stat": 107.0,
+        "wilcoxon_vs0_p": 0.5445904731750488,
+        "tier_gradient_rho": 0.39576,
+        "tier_gradient_p": 0.06827841796282962,
+        "tier_mean": {
+          "low": 0.05003,
+          "mid": -0.02924,
+          "high": -0.00321
+        },
+        "tier_gradient_significant": false
+      },
+      "hr_centroid": {
+        "reference": "HR_centroid_lto",
+        "n_pairs": 23,
+        "mean_sp": 0.11472,
+        "positive_fraction": "21/23",
+        "wilcoxon_vs0_stat": 17.0,
+        "wilcoxon_vs0_p": 4.935264587402344e-05,
+        "tier_gradient_rho": 0.35062,
+        "tier_gradient_p": 0.1009439533676256,
+        "tier_mean": {
+          "low": 0.16758,
+          "mid": 0.05002,
+          "high": 0.09465
+        },
+        "tier_gradient_significant": false
+      }
+    },
+    "Gemma-2-9B": {
+      "goemotions": {
+        "reference": "GoEmotions",
+        "n_pairs": 23,
+        "mean_sp": 0.04749,
+        "positive_fraction": "18/23",
+        "wilcoxon_vs0_stat": 42.0,
+        "wilcoxon_vs0_p": 0.0024156570434570312,
+        "tier_gradient_rho": 0.40878,
+        "tier_gradient_p": 0.05277982672457659,
+        "tier_mean": {
+          "low": 0.08565,
+          "mid": 0.03762,
+          "high": 0.00146
+        },
+        "tier_gradient_significant": false
+      },
+      "brighter_eng": {
+        "reference": "BRIGHTER_eng_native",
+        "n_pairs": 22,
+        "mean_sp": 0.01375,
+        "positive_fraction": "11/22",
+        "wilcoxon_vs0_stat": 115.0,
+        "wilcoxon_vs0_p": 0.7261838912963867,
+        "tier_gradient_rho": 0.22793,
+        "tier_gradient_p": 0.3076272091437925,
+        "tier_mean": {
+          "low": 0.01626,
+          "mid": -0.00521,
+          "high": 0.02854
+        },
+        "tier_gradient_significant": false
+      },
+      "hr_centroid": {
+        "reference": "HR_centroid_lto",
+        "n_pairs": 23,
+        "mean_sp": 0.10491,
+        "positive_fraction": "23/23",
+        "wilcoxon_vs0_stat": 0.0,
+        "wilcoxon_vs0_p": 2.384185791015625e-07,
+        "tier_gradient_rho": 0.20657,
+        "tier_gradient_p": 0.3443184971702399,
+        "tier_mean": {
+          "low": 0.13659,
+          "mid": 0.05915,
+          "high": 0.09887
+        },
+        "tier_gradient_significant": false
+      }
+    },
+    "Llama-3.1-70B": {
+      "goemotions": {
+        "reference": "GoEmotions",
+        "n_pairs": 23,
+        "mean_sp": 0.17249,
+        "positive_fraction": "22/23",
+        "wilcoxon_vs0_stat": 2.0,
+        "wilcoxon_vs0_p": 7.152557373046875e-07,
+        "tier_gradient_rho": 0.13699,
+        "tier_gradient_p": 0.5331031272115638,
+        "tier_mean": {
+          "low": 0.19411,
+          "mid": 0.1625,
+          "high": 0.15017
+        },
+        "tier_gradient_significant": false
+      },
+      "brighter_eng": {
+        "reference": "BRIGHTER_eng_native",
+        "n_pairs": 22,
+        "mean_sp": 0.07284,
+        "positive_fraction": "15/22",
+        "wilcoxon_vs0_stat": 53.0,
+        "wilcoxon_vs0_p": 0.015583038330078125,
+        "tier_gradient_rho": 0.08141,
+        "tier_gradient_p": 0.7187457828969516,
+        "tier_mean": {
+          "low": 0.07271,
+          "mid": 0.04886,
+          "high": 0.09703
+        },
+        "tier_gradient_significant": false
+      },
+      "hr_centroid": {
+        "reference": "HR_centroid_lto",
+        "n_pairs": 23,
+        "mean_sp": 0.16999,
+        "positive_fraction": "17/23",
+        "wilcoxon_vs0_stat": 39.0,
+        "wilcoxon_vs0_p": 0.0016598701477050781,
+        "tier_gradient_rho": 0.49848,
+        "tier_gradient_p": 0.015478977672605716,
+        "tier_mean": {
+          "low": 0.25942,
+          "mid": 0.0923,
+          "high": 0.10881
+        },
+        "tier_gradient_significant": true
+      }
+    },
+    "Llama-3.1-8B": {
+      "goemotions": {
+        "reference": "GoEmotions",
+        "n_pairs": 23,
+        "mean_sp": 0.07538,
+        "positive_fraction": "19/23",
+        "wilcoxon_vs0_stat": 14.0,
+        "wilcoxon_vs0_p": 2.6226043701171875e-05,
+        "tier_gradient_rho": 0.38106,
+        "tier_gradient_p": 0.07281655481032999,
+        "tier_mean": {
+          "low": 0.09371,
+          "mid": 0.08502,
+          "high": 0.04093
+        },
+        "tier_gradient_significant": false
+      },
+      "brighter_eng": {
+        "reference": "BRIGHTER_eng_native",
+        "n_pairs": 22,
+        "mean_sp": 0.02222,
+        "positive_fraction": "14/22",
+        "wilcoxon_vs0_stat": 85.0,
+        "wilcoxon_vs0_p": 0.18697643280029297,
+        "tier_gradient_rho": -0.12148,
+        "tier_gradient_p": 0.5902034855989321,
+        "tier_mean": {
+          "low": 0.03514,
+          "mid": -0.00304,
+          "high": 0.02594
+        },
+        "tier_gradient_significant": false
+      },
+      "hr_centroid": {
+        "reference": "HR_centroid_lto",
+        "n_pairs": 23,
+        "mean_sp": 0.11299,
+        "positive_fraction": "23/23",
+        "wilcoxon_vs0_stat": 0.0,
+        "wilcoxon_vs0_p": 2.384185791015625e-07,
+        "tier_gradient_rho": -0.10491,
+        "tier_gradient_p": 0.6337823622598351,
+        "tier_mean": {
+          "low": 0.11107,
+          "mid": 0.11286,
+          "high": 0.11585
+        },
+        "tier_gradient_significant": false
+      }
+    },
+    "Qwen2.5-7B": {
+      "goemotions": {
+        "reference": "GoEmotions",
+        "n_pairs": 23,
+        "mean_sp": 0.13387,
+        "positive_fraction": "18/23",
+        "wilcoxon_vs0_stat": 26.0,
+        "wilcoxon_vs0_p": 0.00025343894958496094,
+        "tier_gradient_rho": 0.50663,
+        "tier_gradient_p": 0.013623901907708302,
+        "tier_mean": {
+          "low": 0.25417,
+          "mid": 0.04199,
+          "high": 0.04077
+        },
+        "tier_gradient_significant": true
+      },
+      "brighter_eng": {
+        "reference": "BRIGHTER_eng_native",
+        "n_pairs": 22,
+        "mean_sp": 0.05576,
+        "positive_fraction": "16/22",
+        "wilcoxon_vs0_stat": 46.0,
+        "wilcoxon_vs0_p": 0.007443428039550781,
+        "tier_gradient_rho": 0.18786,
+        "tier_gradient_p": 0.40248455715468573,
+        "tier_mean": {
+          "low": 0.06825,
+          "mid": 0.03075,
+          "high": 0.05997
+        },
+        "tier_gradient_significant": false
+      },
+      "hr_centroid": {
+        "reference": "HR_centroid_lto",
+        "n_pairs": 23,
+        "mean_sp": 0.12019,
+        "positive_fraction": "17/23",
+        "wilcoxon_vs0_stat": 29.0,
+        "wilcoxon_vs0_p": 0.00040793418884277344,
+        "tier_gradient_rho": 0.17993,
+        "tier_gradient_p": 0.41134387349819673,
+        "tier_mean": {
+          "low": 0.18513,
+          "mid": 0.04853,
+          "high": 0.08883
+        },
+        "tier_gradient_significant": false
+      }
+    },
+    "gpt-5.4-mini": {
+      "goemotions": {
+        "reference": "GoEmotions",
+        "n_pairs": 23,
+        "mean_sp": 0.13941,
+        "positive_fraction": "22/23",
+        "wilcoxon_vs0_stat": 1.0,
+        "wilcoxon_vs0_p": 4.76837158203125e-07,
+        "tier_gradient_rho": 0.25875,
+        "tier_gradient_p": 0.23319679956047276,
+        "tier_mean": {
+          "low": 0.16178,
+          "mid": 0.14077,
+          "high": 0.10029
+        },
+        "tier_gradient_significant": false
+      },
+      "brighter_eng": {
+        "reference": "BRIGHTER_eng_native",
+        "n_pairs": 22,
+        "mean_sp": 0.01053,
+        "positive_fraction": "10/22",
+        "wilcoxon_vs0_stat": 120.0,
+        "wilcoxon_vs0_p": 0.8485937118530273,
+        "tier_gradient_rho": 0.31059,
+        "tier_gradient_p": 0.15947197673769398,
+        "tier_mean": {
+          "low": 0.01012,
+          "mid": -0.00843,
+          "high": 0.02399
+        },
+        "tier_gradient_significant": false
+      },
+      "hr_centroid": {
+        "reference": "HR_centroid_lto",
+        "n_pairs": 23,
+        "mean_sp": 0.0919,
+        "positive_fraction": "20/23",
+        "wilcoxon_vs0_stat": 26.0,
+        "wilcoxon_vs0_p": 0.00025343894958496094,
+        "tier_gradient_rho": 0.3816,
+        "tier_gradient_p": 0.07237515273092136,
+        "tier_mean": {
+          "low": 0.11711,
+          "mid": 0.03594,
+          "high": 0.08065
+        },
+        "tier_gradient_significant": false
+      }
+    }
+  }
+}

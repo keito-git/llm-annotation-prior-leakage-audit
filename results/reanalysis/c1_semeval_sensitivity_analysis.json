@@ -1,0 +1,627 @@
+{
+  "purpose": "C1: Reference distribution sensitivity analysis. Addresses Himuro #2: paper mentions SemEval-2018 T1 as 2nd reference but results are absent. Uses BRIGHTER English native as principled substitute (same corpus, genre-matched, same annotation scheme).",
+  "data_availability": {
+    "semeval_2018_t1": "NOT PRESENT in project data directory",
+    "reason": "Unclear redistribution license (data棚卸し 2026-07-03: '明確なオープンライセンスなし'). Never downloaded per acquisition_registry.json.",
+    "substitute": "BRIGHTER English native (pnat['eng'])",
+    "substitute_rationale": "BRIGHTER-English is an English social media text corpus with the same 6-emotion annotation scheme. It provides genre-matched sensitivity analysis and is more informative than SemEval-2018 for this research question."
+  },
+  "references": {
+    "GoEmotions": {
+      "description": "Reddit comments (Demszky et al. 2020), 211k annotated texts",
+      "distribution": {
+        "anger": 0.17439914374353266,
+        "disgust": 0.030470598459937184,
+        "fear": 0.026137747516139724,
+        "joy": 0.48822521160291377,
+        "sadness": 0.10849869870223096,
+        "surprise": 0.17226859997524555
+      }
+    },
+    "BRIGHTER_eng_native": {
+      "description": "BRIGHTER English native annotations (same source as test data)",
+      "distribution": {
+        "anger": 0.0767763107685263,
+        "disgust": 0.0,
+        "fear": 0.36800732656643514,
+        "joy": 0.15836068076013127,
+        "sadness": 0.20621231778981913,
+        "surprise": 0.19064336411508814
+      }
+    },
+    "HR_centroid": {
+      "description": "Leave-target-out HR centroid (mean of high-resource BRIGHTER natives)",
+      "n_source_langs": 7
+    }
+  },
+  "summary": {
+    "GoEmotions": {
+      "n_pairs": 161,
+      "positive_fraction": "138/161",
+      "mean_sp": 0.13434,
+      "wilcoxon_vs0_p": 3.633559117908522e-23,
+      "tier_gradient_rho": 0.6126847229986503,
+      "tier_gradient_p": 0.0018835622451076415,
+      "tier_mean": {
+        "low": 0.2048,
+        "mid": 0.09864,
+        "high": 0.0643
+      },
+      "h1_combined_t_obs": 0.43027426254410706,
+      "h1_combined_p": 9.999000099990002e-05,
+      "h1_combined_p_adj": 0.0028997100289971005,
+      "h1_significant": true
+    },
+    "BRIGHTER_eng_native": {
+      "n_pairs": 154,
+      "positive_fraction": "90/154",
+      "mean_sp": 0.03991,
+      "wilcoxon_vs0_p": 0.00022765845669157596,
+      "tier_gradient_rho": -0.04122911610812687,
+      "tier_gradient_p": 0.8554489156811015,
+      "tier_mean": {
+        "low": 0.05346,
+        "mid": 0.0107,
+        "high": 0.04652
+      },
+      "h1_combined_t_obs": 0.06951407528678027,
+      "h1_combined_p": 0.016998300169983,
+      "h1_combined_p_adj": 0.458954104589541,
+      "h1_significant": false
+    },
+    "HR_centroid": {
+      "n_pairs": 161,
+      "positive_fraction": "137/161",
+      "mean_sp": 0.13476,
+      "wilcoxon_vs0_p": 2.5009746607136324e-20,
+      "tier_gradient_rho": 0.2458139742833239,
+      "tier_gradient_p": 0.25822523162646277,
+      "tier_mean": {
+        "low": 0.18852,
+        "mid": 0.07992,
+        "high": 0.10495
+      },
+      "h1_combined_t_obs": 0.4624174548032605,
+      "h1_combined_p": 9.999000099990002e-05,
+      "h1_combined_p_adj": 0.0028997100289971005,
+      "h1_significant": true
+    }
+  },
+  "robustness_findings": {
+    "directional_bias_positive_all_refs": true,
+    "h1_significant_all_refs": false,
+    "tier_gradient_significant_under_goemotions": true,
+    "tier_gradient_significant_under_brighter_eng": false,
+    "tier_gradient_significant_under_hr_centroid": false
+  },
+  "detailed_permutation_results": {
+    "GoEmotions": {
+      "combined_all": {
+        "t_obs": 0.43027426254410706,
+        "p_value": 9.999000099990002e-05,
+        "n_pairs": 161,
+        "p_adj_holm": 0.0028997100289971005
+      },
+      "combined_Aya-23-35B": {
+        "t_obs": 0.6768315510722062,
+        "p_value": 9.999000099990002e-05,
+        "n_pairs": 23,
+        "p_adj_holm": 0.0028997100289971005
+      },
+      "low_Aya-23-35B": {
+        "t_obs": 0.7871175464327931,
+        "p_value": 9.999000099990002e-05,
+        "n_pairs": 10,
+        "p_adj_holm": 0.0028997100289971005
+      },
+      "mid_Aya-23-35B": {
+        "t_obs": 0.5870078363245127,
+        "p_value": 9.999000099990002e-05,
+        "n_pairs": 6,
+        "p_adj_holm": 0.0028997100289971005
+      },
+      "high_Aya-23-35B": {
+        "t_obs": 0.5962718846265332,
+        "p_value": 9.999000099990002e-05,
+        "n_pairs": 7,
+        "p_adj_holm": 0.0028997100289971005
+      },
+      "combined_Aya-23-8B": {
+        "t_obs": 0.4322101355000111,
+        "p_value": 9.999000099990002e-05,
+        "n_pairs": 23,
+        "p_adj_holm": 0.0028997100289971005
+      },
+      "low_Aya-23-8B": {
+        "t_obs": 0.5948047358557457,
+        "p_value": 9.999000099990002e-05,
+        "n_pairs": 10,
+        "p_adj_holm": 0.0028997100289971005
+      },
+      "mid_Aya-23-8B": {
+        "t_obs": 0.5432151262100994,
+        "p_value": 0.0006999300069993001,
+        "n_pairs": 6,
+        "p_adj_holm": 0.007699230076992301
+      },
+      "high_Aya-23-8B": {
+        "t_obs": 0.10478500009745707,
+        "p_value": 0.25837416258374163,
+        "n_pairs": 7,
+        "p_adj_holm": 0.7663233676632337
+      },
+      "combined_Gemma-2-27B": {
+        "t_obs": 0.4492629449328048,
+        "p_value": 9.999000099990002e-05,
+        "n_pairs": 23,
+        "p_adj_holm": 0.0028997100289971005
+      },
+      "low_Gemma-2-27B": {
+        "t_obs": 0.6706018179421953,
+        "p_value": 9.999000099990002e-05,
+        "n_pairs": 10,
+        "p_adj_holm": 0.0028997100289971005
+      },
+      "mid_Gemma-2-27B": {
+        "t_obs": 0.4410914455274928,
+        "p_value": 0.0037996200379962005,
+        "n_pairs": 6,
+        "p_adj_holm": 0.030396960303969604
+      },
+      "high_Gemma-2-27B": {
+        "t_obs": 0.1400686972668,
+        "p_value": 0.19158084191580843,
+        "n_pairs": 7,
+        "p_adj_holm": 0.7663233676632337
+      },
+      "combined_Gemma-2-9B": {
+        "t_obs": 0.2655211755586898,
+        "p_value": 0.0005999400059994001,
+        "n_pairs": 23,
+        "p_adj_holm": 0.007199280071992801
+      },
+      "low_Gemma-2-9B": {
+        "t_obs": 0.442880410336229,
+        "p_value": 0.00039996000399960006,
+        "n_pairs": 10,
+        "p_adj_holm": 0.005999400059994001
+      },
+      "mid_Gemma-2-9B": {
+        "t_obs": 0.329651610912794,
+        "p_value": 0.022797720227977204,
+        "n_pairs": 6,
+        "p_adj_holm": 0.15958404159584041
+      },
+      "high_Gemma-2-9B": {
+        "t_obs": -0.0428181044270271,
+        "p_value": 0.6051394860513949,
+        "n_pairs": 7,
+        "p_adj_holm": 0.7663233676632337
+      },
+      "combined_Llama-3.1-70B": {
+        "t_obs": 0.4323732383408251,
+        "p_value": 9.999000099990002e-05,
+        "n_pairs": 23,
+        "p_adj_holm": 0.0028997100289971005
+      },
+      "low_Llama-3.1-70B": {
+        "t_obs": 0.35753594516657106,
+        "p_value": 0.001999800019998,
+        "n_pairs": 10,
+        "p_adj_holm": 0.01999800019998
+      },
+      "mid_Llama-3.1-70B": {
+        "t_obs": 0.45363731894098563,
+        "p_value": 0.0028997100289971,
+        "n_pairs": 6,
+        "p_adj_holm": 0.0260973902609739
+      },
+      "high_Llama-3.1-70B": {
+        "t_obs": 0.5210573023610502,
+        "p_value": 0.00019998000199980003,
+        "n_pairs": 7,
+        "p_adj_holm": 0.0031996800319968005
+      },
+      "combined_Llama-3.1-8B": {
+        "t_obs": 0.38988876356858543,
+        "p_value": 9.999000099990002e-05,
+        "n_pairs": 23,
+        "p_adj_holm": 0.0028997100289971005
+      },
+      "low_Llama-3.1-8B": {
+        "t_obs": 0.4448173576311194,
+        "p_value": 0.00039996000399960006,
+        "n_pairs": 10,
+        "p_adj_holm": 0.005999400059994001
+      },
+      "mid_Llama-3.1-8B": {
+        "t_obs": 0.5574774871821384,
+        "p_value": 0.0004999500049995,
+        "n_pairs": 6,
+        "p_adj_holm": 0.0064993500649935
+      },
+      "high_Llama-3.1-8B": {
+        "t_obs": 0.16777186609620598,
+        "p_value": 0.1476852314768523,
+        "n_pairs": 7,
+        "p_adj_holm": 0.7384261573842615
+      },
+      "combined_Qwen2.5-7B": {
+        "t_obs": 0.3658320288356278,
+        "p_value": 9.999000099990002e-05,
+        "n_pairs": 23,
+        "p_adj_holm": 0.0028997100289971005
+      },
+      "low_Qwen2.5-7B": {
+        "t_obs": 0.6218289641556287,
+        "p_value": 9.999000099990002e-05,
+        "n_pairs": 10,
+        "p_adj_holm": 0.0028997100289971005
+      },
+      "mid_Qwen2.5-7B": {
+        "t_obs": 0.13239879474761382,
+        "p_value": 0.21387861213878612,
+        "n_pairs": 6,
+        "p_adj_holm": 0.7663233676632337
+      },
+      "high_Qwen2.5-7B": {
+        "t_obs": 0.20020775045392414,
+        "p_value": 0.10378962103789621,
+        "n_pairs": 7,
+        "p_adj_holm": 0.6227377262273772
+      }
+    },
+    "BRIGHTER_eng_native": {
+      "combined_all": {
+        "t_obs": 0.06951407528678027,
+        "p_value": 0.016998300169983,
+        "n_pairs": 154,
+        "p_adj_holm": 0.458954104589541
+      },
+      "combined_Aya-23-35B": {
+        "t_obs": 0.16352226952096294,
+        "p_value": 0.029397060293970604,
+        "n_pairs": 22,
+        "p_adj_holm": 0.7349265073492651
+      },
+      "low_Aya-23-35B": {
+        "t_obs": 0.06332761913262042,
+        "p_value": 0.3147685231476852,
+        "n_pairs": 10,
+        "p_adj_holm": 1.0
+      },
+      "mid_Aya-23-35B": {
+        "t_obs": 0.04745367537304663,
+        "p_value": 0.3915608439156084,
+        "n_pairs": 6,
+        "p_adj_holm": 1.0
+      },
+      "high_Aya-23-35B": {
+        "t_obs": 0.44658194764945,
+        "p_value": 0.0034996500349965005,
+        "n_pairs": 6,
+        "p_adj_holm": 0.10148985101489852
+      },
+      "combined_Aya-23-8B": {
+        "t_obs": 0.008829400407125794,
+        "p_value": 0.45845415458454153,
+        "n_pairs": 22,
+        "p_adj_holm": 1.0
+      },
+      "low_Aya-23-8B": {
+        "t_obs": 0.08770618658752811,
+        "p_value": 0.2525747425257474,
+        "n_pairs": 10,
+        "p_adj_holm": 1.0
+      },
+      "mid_Aya-23-8B": {
+        "t_obs": -0.10881988248830103,
+        "p_value": 0.7472252774722528,
+        "n_pairs": 6,
+        "p_adj_holm": 1.0
+      },
+      "high_Aya-23-8B": {
+        "t_obs": -0.004982626998117902,
+        "p_value": 0.5196480351964804,
+        "n_pairs": 6,
+        "p_adj_holm": 1.0
+      },
+      "combined_Gemma-2-27B": {
+        "t_obs": -0.06824010635355908,
+        "p_value": 0.7793220677932207,
+        "n_pairs": 22,
+        "p_adj_holm": 1.0
+      },
+      "low_Gemma-2-27B": {
+        "t_obs": 0.0875178933608429,
+        "p_value": 0.25307469253074694,
+        "n_pairs": 10,
+        "p_adj_holm": 1.0
+      },
+      "mid_Gemma-2-27B": {
+        "t_obs": -0.3425763812347508,
+        "p_value": 0.9817018298170183,
+        "n_pairs": 6,
+        "p_adj_holm": 1.0
+      },
+      "high_Gemma-2-27B": {
+        "t_obs": -0.05350049766303746,
+        "p_value": 0.634936506349365,
+        "n_pairs": 6,
+        "p_adj_holm": 1.0
+      },
+      "combined_Gemma-2-9B": {
+        "t_obs": -0.0032674770102627663,
+        "p_value": 0.5128487151284872,
+        "n_pairs": 22,
+        "p_adj_holm": 1.0
+      },
+      "low_Gemma-2-9B": {
+        "t_obs": 0.003541625194201409,
+        "p_value": 0.4928507149285071,
+        "n_pairs": 10,
+        "p_adj_holm": 1.0
+      },
+      "mid_Gemma-2-9B": {
+        "t_obs": -0.14741759268599772,
+        "p_value": 0.8147185281471853,
+        "n_pairs": 6,
+        "p_adj_holm": 1.0
+      },
+      "high_Gemma-2-9B": {
+        "t_obs": 0.12953413499136526,
+        "p_value": 0.22457754224577542,
+        "n_pairs": 6,
+        "p_adj_holm": 1.0
+      },
+      "combined_Llama-3.1-70B": {
+        "t_obs": 0.15873806981028593,
+        "p_value": 0.0332966703329667,
+        "n_pairs": 22,
+        "p_adj_holm": 0.7658234176582341
+      },
+      "low_Llama-3.1-70B": {
+        "t_obs": 0.09555003614880064,
+        "p_value": 0.23407659234076592,
+        "n_pairs": 10,
+        "p_adj_holm": 1.0
+      },
+      "mid_Llama-3.1-70B": {
+        "t_obs": 0.06540558099910618,
+        "p_value": 0.34956504349565043,
+        "n_pairs": 6,
+        "p_adj_holm": 1.0
+      },
+      "high_Llama-3.1-70B": {
+        "t_obs": 0.3573839480572744,
+        "p_value": 0.017198280171982803,
+        "n_pairs": 6,
+        "p_adj_holm": 0.458954104589541
+      },
+      "combined_Llama-3.1-8B": {
+        "t_obs": 0.06619851601871392,
+        "p_value": 0.21407859214078592,
+        "n_pairs": 22,
+        "p_adj_holm": 1.0
+      },
+      "low_Llama-3.1-8B": {
+        "t_obs": 0.12010947400980505,
+        "p_value": 0.17818218178182182,
+        "n_pairs": 10,
+        "p_adj_holm": 1.0
+      },
+      "mid_Llama-3.1-8B": {
+        "t_obs": -0.12686637436592343,
+        "p_value": 0.7803219678032197,
+        "n_pairs": 6,
+        "p_adj_holm": 1.0
+      },
+      "high_Llama-3.1-8B": {
+        "t_obs": 0.1694118097515327,
+        "p_value": 0.1586841315868413,
+        "n_pairs": 6,
+        "p_adj_holm": 1.0
+      },
+      "combined_Qwen2.5-7B": {
+        "t_obs": 0.16081785461419534,
+        "p_value": 0.031796820317968204,
+        "n_pairs": 22,
+        "p_adj_holm": 0.7631236876312368
+      },
+      "low_Qwen2.5-7B": {
+        "t_obs": 0.06771526500989306,
+        "p_value": 0.30386961303869614,
+        "n_pairs": 10,
+        "p_adj_holm": 1.0
+      },
+      "mid_Qwen2.5-7B": {
+        "t_obs": 0.09604927646079048,
+        "p_value": 0.2822717728227177,
+        "n_pairs": 6,
+        "p_adj_holm": 1.0
+      },
+      "high_Qwen2.5-7B": {
+        "t_obs": 0.38075741544143726,
+        "p_value": 0.0122987701229877,
+        "n_pairs": 6,
+        "p_adj_holm": 0.3443655634436556
+      }
+    },
+    "HR_centroid": {
+      "combined_all": {
+        "t_obs": 0.4624174548032605,
+        "p_value": 9.999000099990002e-05,
+        "n_pairs": 161,
+        "p_adj_holm": 0.0028997100289971005
+      },
+      "combined_Aya-23-35B": {
+        "t_obs": 0.21954564856629924,
+        "p_value": 0.0057994200579942,
+        "n_pairs": 23,
+        "p_adj_holm": 0.0463953604639536
+      },
+      "low_Aya-23-35B": {
+        "t_obs": 0.1756019893994723,
+        "p_value": 0.0882911708829117,
+        "n_pairs": 10,
+        "p_adj_holm": 0.3531646835316468
+      },
+      "mid_Aya-23-35B": {
+        "t_obs": 0.018219295176851877,
+        "p_value": 0.4550544945505449,
+        "n_pairs": 6,
+        "p_adj_holm": 0.5327467253274673
+      },
+      "high_Aya-23-35B": {
+        "t_obs": 0.4548877502812925,
+        "p_value": 0.0013998600139986002,
+        "n_pairs": 7,
+        "p_adj_holm": 0.013998600139986002
+      },
+      "combined_Aya-23-8B": {
+        "t_obs": 0.522878503368868,
+        "p_value": 9.999000099990002e-05,
+        "n_pairs": 23,
+        "p_adj_holm": 0.0028997100289971005
+      },
+      "low_Aya-23-8B": {
+        "t_obs": 0.5950639764144567,
+        "p_value": 9.999000099990002e-05,
+        "n_pairs": 10,
+        "p_adj_holm": 0.0028997100289971005
+      },
+      "mid_Aya-23-8B": {
+        "t_obs": 0.6209596905326416,
+        "p_value": 9.999000099990002e-05,
+        "n_pairs": 6,
+        "p_adj_holm": 0.0028997100289971005
+      },
+      "high_Aya-23-8B": {
+        "t_obs": 0.3356868100205069,
+        "p_value": 0.013898610138986101,
+        "n_pairs": 7,
+        "p_adj_holm": 0.0694930506949305
+      },
+      "combined_Gemma-2-27B": {
+        "t_obs": 0.5586348291437965,
+        "p_value": 9.999000099990002e-05,
+        "n_pairs": 23,
+        "p_adj_holm": 0.0028997100289971005
+      },
+      "low_Gemma-2-27B": {
+        "t_obs": 0.6015394290053921,
+        "p_value": 9.999000099990002e-05,
+        "n_pairs": 10,
+        "p_adj_holm": 0.0028997100289971005
+      },
+      "mid_Gemma-2-27B": {
+        "t_obs": 0.4156354039384981,
+        "p_value": 0.004999500049995001,
+        "n_pairs": 6,
+        "p_adj_holm": 0.044995500449955005
+      },
+      "high_Gemma-2-27B": {
+        "t_obs": 0.6199134795174869,
+        "p_value": 9.999000099990002e-05,
+        "n_pairs": 7,
+        "p_adj_holm": 0.0028997100289971005
+      },
+      "combined_Gemma-2-9B": {
+        "t_obs": 0.6052102007841214,
+        "p_value": 9.999000099990002e-05,
+        "n_pairs": 23,
+        "p_adj_holm": 0.0028997100289971005
+      },
+      "low_Gemma-2-9B": {
+        "t_obs": 0.6506647206212204,
+        "p_value": 9.999000099990002e-05,
+        "n_pairs": 10,
+        "p_adj_holm": 0.0028997100289971005
+      },
+      "mid_Gemma-2-9B": {
+        "t_obs": 0.5497609992228306,
+        "p_value": 0.00039996000399960006,
+        "n_pairs": 6,
+        "p_adj_holm": 0.004399560043995601
+      },
+      "high_Gemma-2-9B": {
+        "t_obs": 0.5878030594979435,
+        "p_value": 9.999000099990002e-05,
+        "n_pairs": 7,
+        "p_adj_holm": 0.0028997100289971005
+      },
+      "combined_Llama-3.1-70B": {
+        "t_obs": 0.3382014756046258,
+        "p_value": 9.999000099990002e-05,
+        "n_pairs": 23,
+        "p_adj_holm": 0.0028997100289971005
+      },
+      "low_Llama-3.1-70B": {
+        "t_obs": 0.4325768615157591,
+        "p_value": 0.00019998000199980003,
+        "n_pairs": 10,
+        "p_adj_holm": 0.0028997100289971005
+      },
+      "mid_Llama-3.1-70B": {
+        "t_obs": 0.14888846943186335,
+        "p_value": 0.18718128187181282,
+        "n_pairs": 6,
+        "p_adj_holm": 0.5327467253274673
+      },
+      "high_Llama-3.1-70B": {
+        "t_obs": 0.3656477867368035,
+        "p_value": 0.007599240075992401,
+        "n_pairs": 7,
+        "p_adj_holm": 0.05319468053194681
+      },
+      "combined_Llama-3.1-8B": {
+        "t_obs": 0.6506961828158448,
+        "p_value": 9.999000099990002e-05,
+        "n_pairs": 23,
+        "p_adj_holm": 0.0028997100289971005
+      },
+      "low_Llama-3.1-8B": {
+        "t_obs": 0.512481535331338,
+        "p_value": 9.999000099990002e-05,
+        "n_pairs": 10,
+        "p_adj_holm": 0.0028997100289971005
+      },
+      "mid_Llama-3.1-8B": {
+        "t_obs": 0.7465667199160774,
+        "p_value": 9.999000099990002e-05,
+        "n_pairs": 6,
+        "p_adj_holm": 0.0028997100289971005
+      },
+      "high_Llama-3.1-8B": {
+        "t_obs": 0.7659709331363694,
+        "p_value": 9.999000099990002e-05,
+        "n_pairs": 7,
+        "p_adj_holm": 0.0028997100289971005
+      },
+      "combined_Qwen2.5-7B": {
+        "t_obs": 0.3417553433392686,
+        "p_value": 9.999000099990002e-05,
+        "n_pairs": 23,
+        "p_adj_holm": 0.0028997100289971005
+      },
+      "low_Qwen2.5-7B": {
+        "t_obs": 0.30540221034772497,
+        "p_value": 0.0084991500849915,
+        "n_pairs": 10,
+        "p_adj_holm": 0.05319468053194681
+      },
+      "mid_Qwen2.5-7B": {
+        "t_obs": 0.15352879384855098,
+        "p_value": 0.1775822417758224,
+        "n_pairs": 6,
+        "p_adj_holm": 0.5327467253274673
+      },
+      "high_Qwen2.5-7B": {
+        "t_obs": 0.5550254328906605,
+        "p_value": 0.00019998000199980003,
+        "n_pairs": 7,
+        "p_adj_holm": 0.0028997100289971005
+      }
+    }
+  }
+}

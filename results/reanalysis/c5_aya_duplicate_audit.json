@@ -1,0 +1,1183 @@
+{
+  "purpose": "C5: Aya-23-8B n_total=400 root-cause identification and corrected failure rates",
+  "root_cause": {
+    "description": "Batch-level double-write bug: the inference script wrote each batch of 16 items to the JSONL file twice before advancing to the next batch. This results in all 200 text_ids appearing exactly twice, yielding n_total=400 in all 23 language x 2 condition files.",
+    "mechanism": "Each batch appended twice to the output JSONL before clearing the buffer",
+    "evidence": {
+      "duplication_factor_all_files": 2,
+      "all_ids_appear_exactly_twice": true,
+      "most_common_gap_between_duplicates": 16,
+      "batch_size_inferred": 16,
+      "all_duplicates_byte_identical": true
+    }
+  },
+  "statistical_impact": {
+    "all_fail_rates_unchanged_after_dedup": true,
+    "explanation": "Because duplicate entries are byte-identical copies, counting them twice does not alter the failure rate: fail_rate_reported = (2*n_fail_unique)/(2*200) = n_fail_unique/200 = fail_rate_true. The paper's reported failure rates are numerically correct despite n=400.",
+    "paper_claim_max_2p5pct_survives": true,
+    "aya_max_fail_rate_true": 0.015,
+    "non_aya_max_fail_rate": 0.27,
+    "swe_direct_matrix_concern": {
+      "matrix_feared_rate": "6/200=0.030",
+      "actual_true_rate": "3/200=0.0150",
+      "explanation": "The matrix incorrectly assumed 6 unique failures in n=200. In reality, 3 unique items each failed in both duplicate runs, so n_fail_unique=3 and true rate = 3/200 = 0.015."
+    }
+  },
+  "recommended_paper_correction": {
+    "action": "Report n=200 (deduplicated) for Aya-23-8B with explanation of double-write bug",
+    "failure_rate_table": "Failure rates can be left as reported (numerically identical)",
+    "text_change": "Add footnote: 'Aya-23-8B inference output files contained 400 lines per language due to a batch-level double-write (batch_size=16). All duplicate entries are byte-identical; statistics are unaffected. Reported n_total corrected to 200.'"
+  },
+  "per_file_audit": {
+    "afr_direct.jsonl": {
+      "n_total_raw": 400,
+      "n_unique_ids": 200,
+      "n_duplicated_ids": 200,
+      "duplication_factor": 2.0,
+      "batch_size_inferred": 16,
+      "gap_distribution": {
+        "16": 192,
+        "8": 8
+      },
+      "byte_identity": {
+        "parse_success_same": 200,
+        "parse_success_diff": 0,
+        "parsed_same": 200,
+        "parsed_diff": 0,
+        "raw_output_same": 200,
+        "raw_output_diff": 0,
+        "fully_identical": true
+      },
+      "n_fail_reported": 0,
+      "n_fail_true": 0,
+      "fail_rate_reported": 0.0,
+      "fail_rate_true": 0.0,
+      "rate_unchanged": true
+    },
+    "afr_translate.jsonl": {
+      "n_total_raw": 400,
+      "n_unique_ids": 200,
+      "n_duplicated_ids": 200,
+      "duplication_factor": 2.0,
+      "batch_size_inferred": 16,
+      "gap_distribution": {
+        "16": 176,
+        "24": 24
+      },
+      "byte_identity": {
+        "parse_success_same": 200,
+        "parse_success_diff": 0,
+        "parsed_same": 200,
+        "parsed_diff": 0,
+        "raw_output_same": 200,
+        "raw_output_diff": 0,
+        "fully_identical": true
+      },
+      "n_fail_reported": 0,
+      "n_fail_true": 0,
+      "fail_rate_reported": 0.0,
+      "fail_rate_true": 0.0,
+      "rate_unchanged": true
+    },
+    "chn_direct.jsonl": {
+      "n_total_raw": 400,
+      "n_unique_ids": 200,
+      "n_duplicated_ids": 200,
+      "duplication_factor": 2.0,
+      "batch_size_inferred": 16,
+      "gap_distribution": {
+        "16": 192,
+        "8": 8
+      },
+      "byte_identity": {
+        "parse_success_same": 200,
+        "parse_success_diff": 0,
+        "parsed_same": 200,
+        "parsed_diff": 0,
+        "raw_output_same": 200,
+        "raw_output_diff": 0,
+        "fully_identical": true
+      },
+      "n_fail_reported": 0,
+      "n_fail_true": 0,
+      "fail_rate_reported": 0.0,
+      "fail_rate_true": 0.0,
+      "rate_unchanged": true
+    },
+    "chn_translate.jsonl": {
+      "n_total_raw": 400,
+      "n_unique_ids": 200,
+      "n_duplicated_ids": 200,
+      "duplication_factor": 2.0,
+      "batch_size_inferred": 16,
+      "gap_distribution": {
+        "16": 192,
+        "8": 8
+      },
+      "byte_identity": {
+        "parse_success_same": 200,
+        "parse_success_diff": 0,
+        "parsed_same": 200,
+        "parsed_diff": 0,
+        "raw_output_same": 200,
+        "raw_output_diff": 0,
+        "fully_identical": true
+      },
+      "n_fail_reported": 0,
+      "n_fail_true": 0,
+      "fail_rate_reported": 0.0,
+      "fail_rate_true": 0.0,
+      "rate_unchanged": true
+    },
+    "deu_direct.jsonl": {
+      "n_total_raw": 400,
+      "n_unique_ids": 200,
+      "n_duplicated_ids": 200,
+      "duplication_factor": 2.0,
+      "batch_size_inferred": 16,
+      "gap_distribution": {
+        "16": 192,
+        "8": 8
+      },
+      "byte_identity": {
+        "parse_success_same": 200,
+        "parse_success_diff": 0,
+        "parsed_same": 200,
+        "parsed_diff": 0,
+        "raw_output_same": 200,
+        "raw_output_diff": 0,
+        "fully_identical": true
+      },
+      "n_fail_reported": 0,
+      "n_fail_true": 0,
+      "fail_rate_reported": 0.0,
+      "fail_rate_true": 0.0,
+      "rate_unchanged": true
+    },
+    "deu_translate.jsonl": {
+      "n_total_raw": 400,
+      "n_unique_ids": 200,
+      "n_duplicated_ids": 200,
+      "duplication_factor": 2.0,
+      "batch_size_inferred": 16,
+      "gap_distribution": {
+        "16": 192,
+        "8": 8
+      },
+      "byte_identity": {
+        "parse_success_same": 200,
+        "parse_success_diff": 0,
+        "parsed_same": 200,
+        "parsed_diff": 0,
+        "raw_output_same": 200,
+        "raw_output_diff": 0,
+        "fully_identical": true
+      },
+      "n_fail_reported": 0,
+      "n_fail_true": 0,
+      "fail_rate_reported": 0.0,
+      "fail_rate_true": 0.0,
+      "rate_unchanged": true
+    },
+    "eng_direct.jsonl": {
+      "n_total_raw": 400,
+      "n_unique_ids": 200,
+      "n_duplicated_ids": 200,
+      "duplication_factor": 2.0,
+      "batch_size_inferred": 16,
+      "gap_distribution": {
+        "16": 192,
+        "8": 8
+      },
+      "byte_identity": {
+        "parse_success_same": 200,
+        "parse_success_diff": 0,
+        "parsed_same": 200,
+        "parsed_diff": 0,
+        "raw_output_same": 200,
+        "raw_output_diff": 0,
+        "fully_identical": true
+      },
+      "n_fail_reported": 0,
+      "n_fail_true": 0,
+      "fail_rate_reported": 0.0,
+      "fail_rate_true": 0.0,
+      "rate_unchanged": true
+    },
+    "eng_translate.jsonl": {
+      "n_total_raw": 400,
+      "n_unique_ids": 200,
+      "n_duplicated_ids": 200,
+      "duplication_factor": 2.0,
+      "batch_size_inferred": 16,
+      "gap_distribution": {
+        "16": 192,
+        "8": 8
+      },
+      "byte_identity": {
+        "parse_success_same": 200,
+        "parse_success_diff": 0,
+        "parsed_same": 200,
+        "parsed_diff": 0,
+        "raw_output_same": 200,
+        "raw_output_diff": 0,
+        "fully_identical": true
+      },
+      "n_fail_reported": 0,
+      "n_fail_true": 0,
+      "fail_rate_reported": 0.0,
+      "fail_rate_true": 0.0,
+      "rate_unchanged": true
+    },
+    "esp_direct.jsonl": {
+      "n_total_raw": 400,
+      "n_unique_ids": 200,
+      "n_duplicated_ids": 200,
+      "duplication_factor": 2.0,
+      "batch_size_inferred": 16,
+      "gap_distribution": {
+        "16": 192,
+        "8": 8
+      },
+      "byte_identity": {
+        "parse_success_same": 200,
+        "parse_success_diff": 0,
+        "parsed_same": 200,
+        "parsed_diff": 0,
+        "raw_output_same": 200,
+        "raw_output_diff": 0,
+        "fully_identical": true
+      },
+      "n_fail_reported": 0,
+      "n_fail_true": 0,
+      "fail_rate_reported": 0.0,
+      "fail_rate_true": 0.0,
+      "rate_unchanged": true
+    },
+    "esp_translate.jsonl": {
+      "n_total_raw": 400,
+      "n_unique_ids": 200,
+      "n_duplicated_ids": 200,
+      "duplication_factor": 2.0,
+      "batch_size_inferred": 16,
+      "gap_distribution": {
+        "16": 192,
+        "8": 8
+      },
+      "byte_identity": {
+        "parse_success_same": 200,
+        "parse_success_diff": 0,
+        "parsed_same": 200,
+        "parsed_diff": 0,
+        "raw_output_same": 200,
+        "raw_output_diff": 0,
+        "fully_identical": true
+      },
+      "n_fail_reported": 4,
+      "n_fail_true": 2,
+      "fail_rate_reported": 0.01,
+      "fail_rate_true": 0.01,
+      "rate_unchanged": true
+    },
+    "hau_direct.jsonl": {
+      "n_total_raw": 400,
+      "n_unique_ids": 200,
+      "n_duplicated_ids": 200,
+      "duplication_factor": 2.0,
+      "batch_size_inferred": 16,
+      "gap_distribution": {
+        "16": 192,
+        "8": 8
+      },
+      "byte_identity": {
+        "parse_success_same": 200,
+        "parse_success_diff": 0,
+        "parsed_same": 200,
+        "parsed_diff": 0,
+        "raw_output_same": 200,
+        "raw_output_diff": 0,
+        "fully_identical": true
+      },
+      "n_fail_reported": 0,
+      "n_fail_true": 0,
+      "fail_rate_reported": 0.0,
+      "fail_rate_true": 0.0,
+      "rate_unchanged": true
+    },
+    "hau_translate.jsonl": {
+      "n_total_raw": 400,
+      "n_unique_ids": 200,
+      "n_duplicated_ids": 200,
+      "duplication_factor": 2.0,
+      "batch_size_inferred": 16,
+      "gap_distribution": {
+        "16": 192,
+        "8": 8
+      },
+      "byte_identity": {
+        "parse_success_same": 200,
+        "parse_success_diff": 0,
+        "parsed_same": 200,
+        "parsed_diff": 0,
+        "raw_output_same": 200,
+        "raw_output_diff": 0,
+        "fully_identical": true
+      },
+      "n_fail_reported": 0,
+      "n_fail_true": 0,
+      "fail_rate_reported": 0.0,
+      "fail_rate_true": 0.0,
+      "rate_unchanged": true
+    },
+    "hin_direct.jsonl": {
+      "n_total_raw": 400,
+      "n_unique_ids": 200,
+      "n_duplicated_ids": 200,
+      "duplication_factor": 2.0,
+      "batch_size_inferred": 16,
+      "gap_distribution": {
+        "16": 192,
+        "8": 8
+      },
+      "byte_identity": {
+        "parse_success_same": 200,
+        "parse_success_diff": 0,
+        "parsed_same": 200,
+        "parsed_diff": 0,
+        "raw_output_same": 200,
+        "raw_output_diff": 0,
+        "fully_identical": true
+      },
+      "n_fail_reported": 2,
+      "n_fail_true": 1,
+      "fail_rate_reported": 0.005,
+      "fail_rate_true": 0.005,
+      "rate_unchanged": true
+    },
+    "hin_translate.jsonl": {
+      "n_total_raw": 400,
+      "n_unique_ids": 200,
+      "n_duplicated_ids": 200,
+      "duplication_factor": 2.0,
+      "batch_size_inferred": 16,
+      "gap_distribution": {
+        "16": 192,
+        "8": 8
+      },
+      "byte_identity": {
+        "parse_success_same": 200,
+        "parse_success_diff": 0,
+        "parsed_same": 200,
+        "parsed_diff": 0,
+        "raw_output_same": 200,
+        "raw_output_diff": 0,
+        "fully_identical": true
+      },
+      "n_fail_reported": 0,
+      "n_fail_true": 0,
+      "fail_rate_reported": 0.0,
+      "fail_rate_true": 0.0,
+      "rate_unchanged": true
+    },
+    "ibo_direct.jsonl": {
+      "n_total_raw": 400,
+      "n_unique_ids": 200,
+      "n_duplicated_ids": 200,
+      "duplication_factor": 2.0,
+      "batch_size_inferred": 16,
+      "gap_distribution": {
+        "16": 192,
+        "8": 8
+      },
+      "byte_identity": {
+        "parse_success_same": 200,
+        "parse_success_diff": 0,
+        "parsed_same": 200,
+        "parsed_diff": 0,
+        "raw_output_same": 200,
+        "raw_output_diff": 0,
+        "fully_identical": true
+      },
+      "n_fail_reported": 0,
+      "n_fail_true": 0,
+      "fail_rate_reported": 0.0,
+      "fail_rate_true": 0.0,
+      "rate_unchanged": true
+    },
+    "ibo_translate.jsonl": {
+      "n_total_raw": 400,
+      "n_unique_ids": 200,
+      "n_duplicated_ids": 200,
+      "duplication_factor": 2.0,
+      "batch_size_inferred": 16,
+      "gap_distribution": {
+        "16": 192,
+        "8": 8
+      },
+      "byte_identity": {
+        "parse_success_same": 200,
+        "parse_success_diff": 0,
+        "parsed_same": 200,
+        "parsed_diff": 0,
+        "raw_output_same": 200,
+        "raw_output_diff": 0,
+        "fully_identical": true
+      },
+      "n_fail_reported": 0,
+      "n_fail_true": 0,
+      "fail_rate_reported": 0.0,
+      "fail_rate_true": 0.0,
+      "rate_unchanged": true
+    },
+    "ind_direct.jsonl": {
+      "n_total_raw": 400,
+      "n_unique_ids": 200,
+      "n_duplicated_ids": 200,
+      "duplication_factor": 2.0,
+      "batch_size_inferred": 16,
+      "gap_distribution": {
+        "16": 192,
+        "8": 8
+      },
+      "byte_identity": {
+        "parse_success_same": 200,
+        "parse_success_diff": 0,
+        "parsed_same": 200,
+        "parsed_diff": 0,
+        "raw_output_same": 200,
+        "raw_output_diff": 0,
+        "fully_identical": true
+      },
+      "n_fail_reported": 0,
+      "n_fail_true": 0,
+      "fail_rate_reported": 0.0,
+      "fail_rate_true": 0.0,
+      "rate_unchanged": true
+    },
+    "ind_translate.jsonl": {
+      "n_total_raw": 400,
+      "n_unique_ids": 200,
+      "n_duplicated_ids": 200,
+      "duplication_factor": 2.0,
+      "batch_size_inferred": 16,
+      "gap_distribution": {
+        "16": 192,
+        "8": 8
+      },
+      "byte_identity": {
+        "parse_success_same": 200,
+        "parse_success_diff": 0,
+        "parsed_same": 200,
+        "parsed_diff": 0,
+        "raw_output_same": 200,
+        "raw_output_diff": 0,
+        "fully_identical": true
+      },
+      "n_fail_reported": 0,
+      "n_fail_true": 0,
+      "fail_rate_reported": 0.0,
+      "fail_rate_true": 0.0,
+      "rate_unchanged": true
+    },
+    "jav_direct.jsonl": {
+      "n_total_raw": 400,
+      "n_unique_ids": 200,
+      "n_duplicated_ids": 200,
+      "duplication_factor": 2.0,
+      "batch_size_inferred": 16,
+      "gap_distribution": {
+        "16": 192,
+        "8": 8
+      },
+      "byte_identity": {
+        "parse_success_same": 200,
+        "parse_success_diff": 0,
+        "parsed_same": 200,
+        "parsed_diff": 0,
+        "raw_output_same": 200,
+        "raw_output_diff": 0,
+        "fully_identical": true
+      },
+      "n_fail_reported": 0,
+      "n_fail_true": 0,
+      "fail_rate_reported": 0.0,
+      "fail_rate_true": 0.0,
+      "rate_unchanged": true
+    },
+    "jav_translate.jsonl": {
+      "n_total_raw": 400,
+      "n_unique_ids": 200,
+      "n_duplicated_ids": 200,
+      "duplication_factor": 2.0,
+      "batch_size_inferred": 16,
+      "gap_distribution": {
+        "16": 192,
+        "8": 8
+      },
+      "byte_identity": {
+        "parse_success_same": 200,
+        "parse_success_diff": 0,
+        "parsed_same": 200,
+        "parsed_diff": 0,
+        "raw_output_same": 200,
+        "raw_output_diff": 0,
+        "fully_identical": true
+      },
+      "n_fail_reported": 0,
+      "n_fail_true": 0,
+      "fail_rate_reported": 0.0,
+      "fail_rate_true": 0.0,
+      "rate_unchanged": true
+    },
+    "kin_direct.jsonl": {
+      "n_total_raw": 400,
+      "n_unique_ids": 200,
+      "n_duplicated_ids": 200,
+      "duplication_factor": 2.0,
+      "batch_size_inferred": 16,
+      "gap_distribution": {
+        "16": 192,
+        "8": 8
+      },
+      "byte_identity": {
+        "parse_success_same": 200,
+        "parse_success_diff": 0,
+        "parsed_same": 200,
+        "parsed_diff": 0,
+        "raw_output_same": 200,
+        "raw_output_diff": 0,
+        "fully_identical": true
+      },
+      "n_fail_reported": 0,
+      "n_fail_true": 0,
+      "fail_rate_reported": 0.0,
+      "fail_rate_true": 0.0,
+      "rate_unchanged": true
+    },
+    "kin_translate.jsonl": {
+      "n_total_raw": 400,
+      "n_unique_ids": 200,
+      "n_duplicated_ids": 200,
+      "duplication_factor": 2.0,
+      "batch_size_inferred": 16,
+      "gap_distribution": {
+        "16": 192,
+        "8": 8
+      },
+      "byte_identity": {
+        "parse_success_same": 200,
+        "parse_success_diff": 0,
+        "parsed_same": 200,
+        "parsed_diff": 0,
+        "raw_output_same": 200,
+        "raw_output_diff": 0,
+        "fully_identical": true
+      },
+      "n_fail_reported": 0,
+      "n_fail_true": 0,
+      "fail_rate_reported": 0.0,
+      "fail_rate_true": 0.0,
+      "rate_unchanged": true
+    },
+    "mar_direct.jsonl": {
+      "n_total_raw": 400,
+      "n_unique_ids": 200,
+      "n_duplicated_ids": 200,
+      "duplication_factor": 2.0,
+      "batch_size_inferred": 16,
+      "gap_distribution": {
+        "16": 192,
+        "8": 8
+      },
+      "byte_identity": {
+        "parse_success_same": 200,
+        "parse_success_diff": 0,
+        "parsed_same": 200,
+        "parsed_diff": 0,
+        "raw_output_same": 200,
+        "raw_output_diff": 0,
+        "fully_identical": true
+      },
+      "n_fail_reported": 0,
+      "n_fail_true": 0,
+      "fail_rate_reported": 0.0,
+      "fail_rate_true": 0.0,
+      "rate_unchanged": true
+    },
+    "mar_translate.jsonl": {
+      "n_total_raw": 400,
+      "n_unique_ids": 200,
+      "n_duplicated_ids": 200,
+      "duplication_factor": 2.0,
+      "batch_size_inferred": 16,
+      "gap_distribution": {
+        "16": 192,
+        "8": 8
+      },
+      "byte_identity": {
+        "parse_success_same": 200,
+        "parse_success_diff": 0,
+        "parsed_same": 200,
+        "parsed_diff": 0,
+        "raw_output_same": 200,
+        "raw_output_diff": 0,
+        "fully_identical": true
+      },
+      "n_fail_reported": 0,
+      "n_fail_true": 0,
+      "fail_rate_reported": 0.0,
+      "fail_rate_true": 0.0,
+      "rate_unchanged": true
+    },
+    "ptbr_direct.jsonl": {
+      "n_total_raw": 400,
+      "n_unique_ids": 200,
+      "n_duplicated_ids": 200,
+      "duplication_factor": 2.0,
+      "batch_size_inferred": 16,
+      "gap_distribution": {
+        "16": 192,
+        "8": 8
+      },
+      "byte_identity": {
+        "parse_success_same": 200,
+        "parse_success_diff": 0,
+        "parsed_same": 200,
+        "parsed_diff": 0,
+        "raw_output_same": 200,
+        "raw_output_diff": 0,
+        "fully_identical": true
+      },
+      "n_fail_reported": 0,
+      "n_fail_true": 0,
+      "fail_rate_reported": 0.0,
+      "fail_rate_true": 0.0,
+      "rate_unchanged": true
+    },
+    "ptbr_translate.jsonl": {
+      "n_total_raw": 400,
+      "n_unique_ids": 200,
+      "n_duplicated_ids": 200,
+      "duplication_factor": 2.0,
+      "batch_size_inferred": 16,
+      "gap_distribution": {
+        "16": 192,
+        "8": 8
+      },
+      "byte_identity": {
+        "parse_success_same": 200,
+        "parse_success_diff": 0,
+        "parsed_same": 200,
+        "parsed_diff": 0,
+        "raw_output_same": 200,
+        "raw_output_diff": 0,
+        "fully_identical": true
+      },
+      "n_fail_reported": 0,
+      "n_fail_true": 0,
+      "fail_rate_reported": 0.0,
+      "fail_rate_true": 0.0,
+      "rate_unchanged": true
+    },
+    "ron_direct.jsonl": {
+      "n_total_raw": 400,
+      "n_unique_ids": 200,
+      "n_duplicated_ids": 200,
+      "duplication_factor": 2.0,
+      "batch_size_inferred": 16,
+      "gap_distribution": {
+        "16": 192,
+        "8": 8
+      },
+      "byte_identity": {
+        "parse_success_same": 200,
+        "parse_success_diff": 0,
+        "parsed_same": 200,
+        "parsed_diff": 0,
+        "raw_output_same": 200,
+        "raw_output_diff": 0,
+        "fully_identical": true
+      },
+      "n_fail_reported": 0,
+      "n_fail_true": 0,
+      "fail_rate_reported": 0.0,
+      "fail_rate_true": 0.0,
+      "rate_unchanged": true
+    },
+    "ron_translate.jsonl": {
+      "n_total_raw": 400,
+      "n_unique_ids": 200,
+      "n_duplicated_ids": 200,
+      "duplication_factor": 2.0,
+      "batch_size_inferred": 16,
+      "gap_distribution": {
+        "16": 192,
+        "8": 8
+      },
+      "byte_identity": {
+        "parse_success_same": 200,
+        "parse_success_diff": 0,
+        "parsed_same": 200,
+        "parsed_diff": 0,
+        "raw_output_same": 200,
+        "raw_output_diff": 0,
+        "fully_identical": true
+      },
+      "n_fail_reported": 0,
+      "n_fail_true": 0,
+      "fail_rate_reported": 0.0,
+      "fail_rate_true": 0.0,
+      "rate_unchanged": true
+    },
+    "rus_direct.jsonl": {
+      "n_total_raw": 400,
+      "n_unique_ids": 200,
+      "n_duplicated_ids": 200,
+      "duplication_factor": 2.0,
+      "batch_size_inferred": 16,
+      "gap_distribution": {
+        "16": 192,
+        "8": 8
+      },
+      "byte_identity": {
+        "parse_success_same": 200,
+        "parse_success_diff": 0,
+        "parsed_same": 200,
+        "parsed_diff": 0,
+        "raw_output_same": 200,
+        "raw_output_diff": 0,
+        "fully_identical": true
+      },
+      "n_fail_reported": 0,
+      "n_fail_true": 0,
+      "fail_rate_reported": 0.0,
+      "fail_rate_true": 0.0,
+      "rate_unchanged": true
+    },
+    "rus_translate.jsonl": {
+      "n_total_raw": 400,
+      "n_unique_ids": 200,
+      "n_duplicated_ids": 200,
+      "duplication_factor": 2.0,
+      "batch_size_inferred": 16,
+      "gap_distribution": {
+        "16": 192,
+        "8": 8
+      },
+      "byte_identity": {
+        "parse_success_same": 200,
+        "parse_success_diff": 0,
+        "parsed_same": 200,
+        "parsed_diff": 0,
+        "raw_output_same": 200,
+        "raw_output_diff": 0,
+        "fully_identical": true
+      },
+      "n_fail_reported": 0,
+      "n_fail_true": 0,
+      "fail_rate_reported": 0.0,
+      "fail_rate_true": 0.0,
+      "rate_unchanged": true
+    },
+    "sun_direct.jsonl": {
+      "n_total_raw": 400,
+      "n_unique_ids": 200,
+      "n_duplicated_ids": 200,
+      "duplication_factor": 2.0,
+      "batch_size_inferred": 16,
+      "gap_distribution": {
+        "16": 192,
+        "8": 8
+      },
+      "byte_identity": {
+        "parse_success_same": 200,
+        "parse_success_diff": 0,
+        "parsed_same": 200,
+        "parsed_diff": 0,
+        "raw_output_same": 200,
+        "raw_output_diff": 0,
+        "fully_identical": true
+      },
+      "n_fail_reported": 0,
+      "n_fail_true": 0,
+      "fail_rate_reported": 0.0,
+      "fail_rate_true": 0.0,
+      "rate_unchanged": true
+    },
+    "sun_translate.jsonl": {
+      "n_total_raw": 400,
+      "n_unique_ids": 200,
+      "n_duplicated_ids": 200,
+      "duplication_factor": 2.0,
+      "batch_size_inferred": 16,
+      "gap_distribution": {
+        "16": 192,
+        "8": 8
+      },
+      "byte_identity": {
+        "parse_success_same": 200,
+        "parse_success_diff": 0,
+        "parsed_same": 200,
+        "parsed_diff": 0,
+        "raw_output_same": 200,
+        "raw_output_diff": 0,
+        "fully_identical": true
+      },
+      "n_fail_reported": 0,
+      "n_fail_true": 0,
+      "fail_rate_reported": 0.0,
+      "fail_rate_true": 0.0,
+      "rate_unchanged": true
+    },
+    "swa_direct.jsonl": {
+      "n_total_raw": 400,
+      "n_unique_ids": 200,
+      "n_duplicated_ids": 200,
+      "duplication_factor": 2.0,
+      "batch_size_inferred": 16,
+      "gap_distribution": {
+        "16": 192,
+        "8": 8
+      },
+      "byte_identity": {
+        "parse_success_same": 200,
+        "parse_success_diff": 0,
+        "parsed_same": 200,
+        "parsed_diff": 0,
+        "raw_output_same": 200,
+        "raw_output_diff": 0,
+        "fully_identical": true
+      },
+      "n_fail_reported": 0,
+      "n_fail_true": 0,
+      "fail_rate_reported": 0.0,
+      "fail_rate_true": 0.0,
+      "rate_unchanged": true
+    },
+    "swa_translate.jsonl": {
+      "n_total_raw": 400,
+      "n_unique_ids": 200,
+      "n_duplicated_ids": 200,
+      "duplication_factor": 2.0,
+      "batch_size_inferred": 16,
+      "gap_distribution": {
+        "16": 192,
+        "8": 8
+      },
+      "byte_identity": {
+        "parse_success_same": 200,
+        "parse_success_diff": 0,
+        "parsed_same": 200,
+        "parsed_diff": 0,
+        "raw_output_same": 200,
+        "raw_output_diff": 0,
+        "fully_identical": true
+      },
+      "n_fail_reported": 0,
+      "n_fail_true": 0,
+      "fail_rate_reported": 0.0,
+      "fail_rate_true": 0.0,
+      "rate_unchanged": true
+    },
+    "swe_direct.jsonl": {
+      "n_total_raw": 400,
+      "n_unique_ids": 200,
+      "n_duplicated_ids": 200,
+      "duplication_factor": 2.0,
+      "batch_size_inferred": 16,
+      "gap_distribution": {
+        "16": 192,
+        "8": 8
+      },
+      "byte_identity": {
+        "parse_success_same": 200,
+        "parse_success_diff": 0,
+        "parsed_same": 200,
+        "parsed_diff": 0,
+        "raw_output_same": 200,
+        "raw_output_diff": 0,
+        "fully_identical": true
+      },
+      "n_fail_reported": 6,
+      "n_fail_true": 3,
+      "fail_rate_reported": 0.015,
+      "fail_rate_true": 0.015,
+      "rate_unchanged": true
+    },
+    "swe_translate.jsonl": {
+      "n_total_raw": 400,
+      "n_unique_ids": 200,
+      "n_duplicated_ids": 200,
+      "duplication_factor": 2.0,
+      "batch_size_inferred": 16,
+      "gap_distribution": {
+        "16": 192,
+        "8": 8
+      },
+      "byte_identity": {
+        "parse_success_same": 200,
+        "parse_success_diff": 0,
+        "parsed_same": 200,
+        "parsed_diff": 0,
+        "raw_output_same": 200,
+        "raw_output_diff": 0,
+        "fully_identical": true
+      },
+      "n_fail_reported": 0,
+      "n_fail_true": 0,
+      "fail_rate_reported": 0.0,
+      "fail_rate_true": 0.0,
+      "rate_unchanged": true
+    },
+    "tat_direct.jsonl": {
+      "n_total_raw": 400,
+      "n_unique_ids": 200,
+      "n_duplicated_ids": 200,
+      "duplication_factor": 2.0,
+      "batch_size_inferred": 16,
+      "gap_distribution": {
+        "16": 192,
+        "8": 8
+      },
+      "byte_identity": {
+        "parse_success_same": 200,
+        "parse_success_diff": 0,
+        "parsed_same": 200,
+        "parsed_diff": 0,
+        "raw_output_same": 200,
+        "raw_output_diff": 0,
+        "fully_identical": true
+      },
+      "n_fail_reported": 0,
+      "n_fail_true": 0,
+      "fail_rate_reported": 0.0,
+      "fail_rate_true": 0.0,
+      "rate_unchanged": true
+    },
+    "tat_translate.jsonl": {
+      "n_total_raw": 400,
+      "n_unique_ids": 200,
+      "n_duplicated_ids": 200,
+      "duplication_factor": 2.0,
+      "batch_size_inferred": 16,
+      "gap_distribution": {
+        "16": 192,
+        "8": 8
+      },
+      "byte_identity": {
+        "parse_success_same": 200,
+        "parse_success_diff": 0,
+        "parsed_same": 200,
+        "parsed_diff": 0,
+        "raw_output_same": 200,
+        "raw_output_diff": 0,
+        "fully_identical": true
+      },
+      "n_fail_reported": 0,
+      "n_fail_true": 0,
+      "fail_rate_reported": 0.0,
+      "fail_rate_true": 0.0,
+      "rate_unchanged": true
+    },
+    "ukr_direct.jsonl": {
+      "n_total_raw": 400,
+      "n_unique_ids": 200,
+      "n_duplicated_ids": 200,
+      "duplication_factor": 2.0,
+      "batch_size_inferred": 16,
+      "gap_distribution": {
+        "16": 192,
+        "8": 8
+      },
+      "byte_identity": {
+        "parse_success_same": 200,
+        "parse_success_diff": 0,
+        "parsed_same": 200,
+        "parsed_diff": 0,
+        "raw_output_same": 200,
+        "raw_output_diff": 0,
+        "fully_identical": true
+      },
+      "n_fail_reported": 0,
+      "n_fail_true": 0,
+      "fail_rate_reported": 0.0,
+      "fail_rate_true": 0.0,
+      "rate_unchanged": true
+    },
+    "ukr_translate.jsonl": {
+      "n_total_raw": 400,
+      "n_unique_ids": 200,
+      "n_duplicated_ids": 200,
+      "duplication_factor": 2.0,
+      "batch_size_inferred": 16,
+      "gap_distribution": {
+        "16": 192,
+        "8": 8
+      },
+      "byte_identity": {
+        "parse_success_same": 200,
+        "parse_success_diff": 0,
+        "parsed_same": 200,
+        "parsed_diff": 0,
+        "raw_output_same": 200,
+        "raw_output_diff": 0,
+        "fully_identical": true
+      },
+      "n_fail_reported": 0,
+      "n_fail_true": 0,
+      "fail_rate_reported": 0.0,
+      "fail_rate_true": 0.0,
+      "rate_unchanged": true
+    },
+    "xho_direct.jsonl": {
+      "n_total_raw": 400,
+      "n_unique_ids": 200,
+      "n_duplicated_ids": 200,
+      "duplication_factor": 2.0,
+      "batch_size_inferred": 16,
+      "gap_distribution": {
+        "16": 192,
+        "8": 8
+      },
+      "byte_identity": {
+        "parse_success_same": 200,
+        "parse_success_diff": 0,
+        "parsed_same": 200,
+        "parsed_diff": 0,
+        "raw_output_same": 200,
+        "raw_output_diff": 0,
+        "fully_identical": true
+      },
+      "n_fail_reported": 0,
+      "n_fail_true": 0,
+      "fail_rate_reported": 0.0,
+      "fail_rate_true": 0.0,
+      "rate_unchanged": true
+    },
+    "xho_translate.jsonl": {
+      "n_total_raw": 400,
+      "n_unique_ids": 200,
+      "n_duplicated_ids": 200,
+      "duplication_factor": 2.0,
+      "batch_size_inferred": 16,
+      "gap_distribution": {
+        "16": 192,
+        "8": 8
+      },
+      "byte_identity": {
+        "parse_success_same": 200,
+        "parse_success_diff": 0,
+        "parsed_same": 200,
+        "parsed_diff": 0,
+        "raw_output_same": 200,
+        "raw_output_diff": 0,
+        "fully_identical": true
+      },
+      "n_fail_reported": 0,
+      "n_fail_true": 0,
+      "fail_rate_reported": 0.0,
+      "fail_rate_true": 0.0,
+      "rate_unchanged": true
+    },
+    "yor_direct.jsonl": {
+      "n_total_raw": 400,
+      "n_unique_ids": 200,
+      "n_duplicated_ids": 200,
+      "duplication_factor": 2.0,
+      "batch_size_inferred": 16,
+      "gap_distribution": {
+        "16": 192,
+        "8": 8
+      },
+      "byte_identity": {
+        "parse_success_same": 200,
+        "parse_success_diff": 0,
+        "parsed_same": 200,
+        "parsed_diff": 0,
+        "raw_output_same": 200,
+        "raw_output_diff": 0,
+        "fully_identical": true
+      },
+      "n_fail_reported": 0,
+      "n_fail_true": 0,
+      "fail_rate_reported": 0.0,
+      "fail_rate_true": 0.0,
+      "rate_unchanged": true
+    },
+    "yor_translate.jsonl": {
+      "n_total_raw": 400,
+      "n_unique_ids": 200,
+      "n_duplicated_ids": 200,
+      "duplication_factor": 2.0,
+      "batch_size_inferred": 16,
+      "gap_distribution": {
+        "16": 192,
+        "8": 8
+      },
+      "byte_identity": {
+        "parse_success_same": 200,
+        "parse_success_diff": 0,
+        "parsed_same": 200,
+        "parsed_diff": 0,
+        "raw_output_same": 200,
+        "raw_output_diff": 0,
+        "fully_identical": true
+      },
+      "n_fail_reported": 0,
+      "n_fail_true": 0,
+      "fail_rate_reported": 0.0,
+      "fail_rate_true": 0.0,
+      "rate_unchanged": true
+    },
+    "zul_direct.jsonl": {
+      "n_total_raw": 400,
+      "n_unique_ids": 200,
+      "n_duplicated_ids": 200,
+      "duplication_factor": 2.0,
+      "batch_size_inferred": 16,
+      "gap_distribution": {
+        "16": 192,
+        "8": 8
+      },
+      "byte_identity": {
+        "parse_success_same": 200,
+        "parse_success_diff": 0,
+        "parsed_same": 200,
+        "parsed_diff": 0,
+        "raw_output_same": 200,
+        "raw_output_diff": 0,
+        "fully_identical": true
+      },
+      "n_fail_reported": 0,
+      "n_fail_true": 0,
+      "fail_rate_reported": 0.0,
+      "fail_rate_true": 0.0,
+      "rate_unchanged": true
+    },
+    "zul_translate.jsonl": {
+      "n_total_raw": 400,
+      "n_unique_ids": 200,
+      "n_duplicated_ids": 200,
+      "duplication_factor": 2.0,
+      "batch_size_inferred": 16,
+      "gap_distribution": {
+        "16": 192,
+        "8": 8
+      },
+      "byte_identity": {
+        "parse_success_same": 200,
+        "parse_success_diff": 0,
+        "parsed_same": 200,
+        "parsed_diff": 0,
+        "raw_output_same": 200,
+        "raw_output_diff": 0,
+        "fully_identical": true
+      },
+      "n_fail_reported": 0,
+      "n_fail_true": 0,
+      "fail_rate_reported": 0.0,
+      "fail_rate_true": 0.0,
+      "rate_unchanged": true
+    }
+  }
+}

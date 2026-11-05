@@ -1,0 +1,1287 @@
+{
+  "purpose": "C4: BRIGHTER English-native reference identification table. Addresses Tsuji W3: positive pair count (90/154) and supporting statistics were not available as a standalone JSON.",
+  "method": {
+    "v_total": "P_LLM_direct(l,m) - P_native(l)",
+    "v_BRENG": "P_native_eng - P_native(l) [BRIGHTER English native, leave-target-out of self]",
+    "v_NONENG": "P_mean_noneng_hr - P_native(l) [mean of non-English high-resource BRIGHTER natives]",
+    "sp_BRENG": "dot(v_total, v_BRENG) / norm(v_BRENG)",
+    "n": 154,
+    "excluded": "lang=='eng' (English cannot be its own BRIGHTER-eng target)"
+  },
+  "brighter_eng_native": {
+    "n_pairs": 154,
+    "n_positive": 90,
+    "positive_fraction": "90/154",
+    "mean": 0.03991,
+    "wilcoxon_vs0_p": 0.00022765845669157596,
+    "wilcoxon_vs_noneng_p": 3.7402627098874485e-19,
+    "n_breng_gt_noneng": 28
+  },
+  "noneng_hr_reference": {
+    "n_positive": 131,
+    "mean": 0.13556
+  },
+  "paper_claim_verification": {
+    "claimed_positive": "90/154",
+    "recomputed_positive": "90/154",
+    "match_positive": true,
+    "claimed_mean": "+0.040",
+    "recomputed_mean": 0.0399,
+    "match_mean": true,
+    "claimed_p_3p7e19": "p=3.7e-19 (BRENG vs NONENG paired Wilcoxon, from new_analyses_summary)",
+    "recomputed_p_breng_vs_noneng": 3.7402627098874485e-19,
+    "match_p_breng_vs_noneng": true,
+    "clarification": "p=3.7e-19 is the two-sided paired Wilcoxon between sp_BRENG and sp_NONENG. It shows sp_BRENG significantly SMALLER than sp_NONENG (mean +0.0399 vs +0.1356), supporting the conclusion that shifts are toward generic high-resource profile, not specifically English-native."
+  },
+  "tier_breakdown": {
+    "low": {
+      "n": 70,
+      "sp_BRENG_positive": 40,
+      "sp_BRENG_mean": 0.05346
+    },
+    "mid": {
+      "n": 42,
+      "sp_BRENG_positive": 18,
+      "sp_BRENG_mean": 0.0107
+    },
+    "high": {
+      "n": 42,
+      "sp_BRENG_positive": 32,
+      "sp_BRENG_mean": 0.04652
+    }
+  },
+  "per_pair_table": [
+    {
+      "lang": "chn",
+      "model": "Qwen2.5-7B",
+      "tier": "high",
+      "sp_BRENG": 0.09028,
+      "sp_NONENG": 0.064456,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "chn",
+      "model": "Llama-3.1-8B",
+      "tier": "high",
+      "sp_BRENG": 0.093596,
+      "sp_NONENG": 0.083211,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "chn",
+      "model": "Gemma-2-9B",
+      "tier": "high",
+      "sp_BRENG": 0.072325,
+      "sp_NONENG": 0.1103,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "chn",
+      "model": "Aya-23-8B",
+      "tier": "high",
+      "sp_BRENG": 0.012583,
+      "sp_NONENG": -0.051967,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "chn",
+      "model": "Gemma-2-27B",
+      "tier": "high",
+      "sp_BRENG": 0.046787,
+      "sp_NONENG": 0.075942,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "chn",
+      "model": "Aya-23-35B",
+      "tier": "high",
+      "sp_BRENG": 0.182573,
+      "sp_NONENG": 0.124378,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "chn",
+      "model": "Llama-3.1-70B",
+      "tier": "high",
+      "sp_BRENG": 0.155636,
+      "sp_NONENG": 0.111781,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "deu",
+      "model": "Qwen2.5-7B",
+      "tier": "high",
+      "sp_BRENG": 0.102121,
+      "sp_NONENG": 0.109553,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "deu",
+      "model": "Llama-3.1-8B",
+      "tier": "high",
+      "sp_BRENG": 0.071529,
+      "sp_NONENG": 0.101483,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "deu",
+      "model": "Gemma-2-9B",
+      "tier": "high",
+      "sp_BRENG": 0.017848,
+      "sp_NONENG": 0.016299,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "deu",
+      "model": "Aya-23-8B",
+      "tier": "high",
+      "sp_BRENG": 0.022403,
+      "sp_NONENG": 0.15876,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "deu",
+      "model": "Gemma-2-27B",
+      "tier": "high",
+      "sp_BRENG": -0.030507,
+      "sp_NONENG": 0.043978,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "deu",
+      "model": "Aya-23-35B",
+      "tier": "high",
+      "sp_BRENG": 0.177768,
+      "sp_NONENG": 0.241485,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "deu",
+      "model": "Llama-3.1-70B",
+      "tier": "high",
+      "sp_BRENG": 0.156913,
+      "sp_NONENG": 0.255267,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "esp",
+      "model": "Qwen2.5-7B",
+      "tier": "high",
+      "sp_BRENG": 0.071334,
+      "sp_NONENG": 0.082966,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "esp",
+      "model": "Llama-3.1-8B",
+      "tier": "high",
+      "sp_BRENG": 0.012031,
+      "sp_NONENG": 0.136798,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "esp",
+      "model": "Gemma-2-9B",
+      "tier": "high",
+      "sp_BRENG": -0.008599,
+      "sp_NONENG": 0.046611,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "esp",
+      "model": "Aya-23-8B",
+      "tier": "high",
+      "sp_BRENG": 0.021431,
+      "sp_NONENG": 0.091972,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "esp",
+      "model": "Gemma-2-27B",
+      "tier": "high",
+      "sp_BRENG": -0.004187,
+      "sp_NONENG": 0.061208,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "esp",
+      "model": "Aya-23-35B",
+      "tier": "high",
+      "sp_BRENG": 0.086593,
+      "sp_NONENG": 0.065428,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "esp",
+      "model": "Llama-3.1-70B",
+      "tier": "high",
+      "sp_BRENG": 0.078769,
+      "sp_NONENG": 0.090076,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "ptbr",
+      "model": "Qwen2.5-7B",
+      "tier": "high",
+      "sp_BRENG": 0.026194,
+      "sp_NONENG": 0.058285,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "ptbr",
+      "model": "Llama-3.1-8B",
+      "tier": "high",
+      "sp_BRENG": -0.019095,
+      "sp_NONENG": 0.117605,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "ptbr",
+      "model": "Gemma-2-9B",
+      "tier": "high",
+      "sp_BRENG": 0.046947,
+      "sp_NONENG": 0.250856,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "ptbr",
+      "model": "Aya-23-8B",
+      "tier": "high",
+      "sp_BRENG": -0.124799,
+      "sp_NONENG": 0.015773,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "ptbr",
+      "model": "Gemma-2-27B",
+      "tier": "high",
+      "sp_BRENG": 0.000588,
+      "sp_NONENG": 0.21972,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "ptbr",
+      "model": "Aya-23-35B",
+      "tier": "high",
+      "sp_BRENG": 0.125895,
+      "sp_NONENG": 0.099753,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "ptbr",
+      "model": "Llama-3.1-70B",
+      "tier": "high",
+      "sp_BRENG": 0.027341,
+      "sp_NONENG": 0.006579,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "rus",
+      "model": "Qwen2.5-7B",
+      "tier": "high",
+      "sp_BRENG": 0.00778,
+      "sp_NONENG": 0.015003,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "rus",
+      "model": "Llama-3.1-8B",
+      "tier": "high",
+      "sp_BRENG": -0.055191,
+      "sp_NONENG": 0.061362,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "rus",
+      "model": "Gemma-2-9B",
+      "tier": "high",
+      "sp_BRENG": -0.025595,
+      "sp_NONENG": 0.029765,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "rus",
+      "model": "Aya-23-8B",
+      "tier": "high",
+      "sp_BRENG": -0.051146,
+      "sp_NONENG": 0.036264,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "rus",
+      "model": "Gemma-2-27B",
+      "tier": "high",
+      "sp_BRENG": -0.052519,
+      "sp_NONENG": 0.068616,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "rus",
+      "model": "Aya-23-35B",
+      "tier": "high",
+      "sp_BRENG": -0.010789,
+      "sp_NONENG": -0.020184,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "rus",
+      "model": "Llama-3.1-70B",
+      "tier": "high",
+      "sp_BRENG": 0.017881,
+      "sp_NONENG": -0.107139,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "swe",
+      "model": "Qwen2.5-7B",
+      "tier": "high",
+      "sp_BRENG": 0.062119,
+      "sp_NONENG": 0.081006,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "swe",
+      "model": "Llama-3.1-8B",
+      "tier": "high",
+      "sp_BRENG": 0.052791,
+      "sp_NONENG": 0.122349,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "swe",
+      "model": "Gemma-2-9B",
+      "tier": "high",
+      "sp_BRENG": 0.068331,
+      "sp_NONENG": 0.129324,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "swe",
+      "model": "Aya-23-8B",
+      "tier": "high",
+      "sp_BRENG": 0.126868,
+      "sp_NONENG": 0.205683,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "swe",
+      "model": "Gemma-2-27B",
+      "tier": "high",
+      "sp_BRENG": 0.020595,
+      "sp_NONENG": 0.09513,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "swe",
+      "model": "Aya-23-35B",
+      "tier": "high",
+      "sp_BRENG": 0.134647,
+      "sp_NONENG": 0.124964,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "swe",
+      "model": "Llama-3.1-70B",
+      "tier": "high",
+      "sp_BRENG": 0.145637,
+      "sp_NONENG": 0.210643,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "afr",
+      "model": "Qwen2.5-7B",
+      "tier": "mid",
+      "sp_BRENG": 0.147362,
+      "sp_NONENG": 0.201853,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "afr",
+      "model": "Llama-3.1-8B",
+      "tier": "mid",
+      "sp_BRENG": 0.058933,
+      "sp_NONENG": 0.128057,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "afr",
+      "model": "Gemma-2-9B",
+      "tier": "mid",
+      "sp_BRENG": 0.070129,
+      "sp_NONENG": 0.113707,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "afr",
+      "model": "Aya-23-8B",
+      "tier": "mid",
+      "sp_BRENG": 0.153167,
+      "sp_NONENG": 0.415946,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "afr",
+      "model": "Gemma-2-27B",
+      "tier": "mid",
+      "sp_BRENG": -0.061453,
+      "sp_NONENG": -0.034572,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "afr",
+      "model": "Aya-23-35B",
+      "tier": "mid",
+      "sp_BRENG": 0.272892,
+      "sp_NONENG": 0.253186,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "afr",
+      "model": "Llama-3.1-70B",
+      "tier": "mid",
+      "sp_BRENG": 0.30517,
+      "sp_NONENG": 0.593596,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "hin",
+      "model": "Qwen2.5-7B",
+      "tier": "mid",
+      "sp_BRENG": 0.010149,
+      "sp_NONENG": -0.004253,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "hin",
+      "model": "Llama-3.1-8B",
+      "tier": "mid",
+      "sp_BRENG": -0.056977,
+      "sp_NONENG": 0.07014,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "hin",
+      "model": "Gemma-2-9B",
+      "tier": "mid",
+      "sp_BRENG": -0.032438,
+      "sp_NONENG": 0.025336,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "hin",
+      "model": "Aya-23-8B",
+      "tier": "mid",
+      "sp_BRENG": -0.026072,
+      "sp_NONENG": 0.02737,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "hin",
+      "model": "Gemma-2-27B",
+      "tier": "mid",
+      "sp_BRENG": -0.040447,
+      "sp_NONENG": 0.053586,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "hin",
+      "model": "Aya-23-35B",
+      "tier": "mid",
+      "sp_BRENG": -0.004106,
+      "sp_NONENG": 0.002787,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "hin",
+      "model": "Llama-3.1-70B",
+      "tier": "mid",
+      "sp_BRENG": 0.009542,
+      "sp_NONENG": -0.027932,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "ind",
+      "model": "Qwen2.5-7B",
+      "tier": "mid",
+      "sp_BRENG": -0.011546,
+      "sp_NONENG": -0.055523,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "ind",
+      "model": "Llama-3.1-8B",
+      "tier": "mid",
+      "sp_BRENG": 0.002804,
+      "sp_NONENG": 0.104673,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "ind",
+      "model": "Gemma-2-9B",
+      "tier": "mid",
+      "sp_BRENG": -0.015169,
+      "sp_NONENG": 0.036466,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "ind",
+      "model": "Aya-23-8B",
+      "tier": "mid",
+      "sp_BRENG": 0.017197,
+      "sp_NONENG": 0.111092,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "ind",
+      "model": "Gemma-2-27B",
+      "tier": "mid",
+      "sp_BRENG": -0.036411,
+      "sp_NONENG": 0.024569,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "ind",
+      "model": "Aya-23-35B",
+      "tier": "mid",
+      "sp_BRENG": -0.014993,
+      "sp_NONENG": -0.09809,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "ind",
+      "model": "Llama-3.1-70B",
+      "tier": "mid",
+      "sp_BRENG": -0.001593,
+      "sp_NONENG": -0.021782,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "mar",
+      "model": "Qwen2.5-7B",
+      "tier": "mid",
+      "sp_BRENG": -0.006182,
+      "sp_NONENG": -0.02315,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "mar",
+      "model": "Llama-3.1-8B",
+      "tier": "mid",
+      "sp_BRENG": -0.047449,
+      "sp_NONENG": 0.061212,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "mar",
+      "model": "Gemma-2-9B",
+      "tier": "mid",
+      "sp_BRENG": -0.057564,
+      "sp_NONENG": 0.046104,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "mar",
+      "model": "Aya-23-8B",
+      "tier": "mid",
+      "sp_BRENG": -0.129134,
+      "sp_NONENG": 0.12165,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "mar",
+      "model": "Gemma-2-27B",
+      "tier": "mid",
+      "sp_BRENG": -0.06417,
+      "sp_NONENG": 0.0726,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "mar",
+      "model": "Aya-23-35B",
+      "tier": "mid",
+      "sp_BRENG": -0.041918,
+      "sp_NONENG": -0.021991,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "mar",
+      "model": "Llama-3.1-70B",
+      "tier": "mid",
+      "sp_BRENG": -0.001913,
+      "sp_NONENG": -0.082749,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "ron",
+      "model": "Qwen2.5-7B",
+      "tier": "mid",
+      "sp_BRENG": 0.056877,
+      "sp_NONENG": 0.126137,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "ron",
+      "model": "Llama-3.1-8B",
+      "tier": "mid",
+      "sp_BRENG": 0.040333,
+      "sp_NONENG": 0.146485,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "ron",
+      "model": "Gemma-2-9B",
+      "tier": "mid",
+      "sp_BRENG": 0.001076,
+      "sp_NONENG": 0.063377,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "ron",
+      "model": "Aya-23-8B",
+      "tier": "mid",
+      "sp_BRENG": -0.056761,
+      "sp_NONENG": 0.180574,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "ron",
+      "model": "Gemma-2-27B",
+      "tier": "mid",
+      "sp_BRENG": 0.033737,
+      "sp_NONENG": 0.08699,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "ron",
+      "model": "Aya-23-35B",
+      "tier": "mid",
+      "sp_BRENG": 0.03084,
+      "sp_NONENG": 0.03084,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "ron",
+      "model": "Llama-3.1-70B",
+      "tier": "mid",
+      "sp_BRENG": -0.033759,
+      "sp_NONENG": 0.104624,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "ukr",
+      "model": "Qwen2.5-7B",
+      "tier": "mid",
+      "sp_BRENG": -0.012139,
+      "sp_NONENG": 0.027968,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "ukr",
+      "model": "Llama-3.1-8B",
+      "tier": "mid",
+      "sp_BRENG": -0.015888,
+      "sp_NONENG": 0.155651,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "ukr",
+      "model": "Gemma-2-9B",
+      "tier": "mid",
+      "sp_BRENG": 0.002721,
+      "sp_NONENG": 0.079228,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "ukr",
+      "model": "Aya-23-8B",
+      "tier": "mid",
+      "sp_BRENG": 0.013368,
+      "sp_NONENG": 0.142057,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "ukr",
+      "model": "Gemma-2-27B",
+      "tier": "mid",
+      "sp_BRENG": -0.006695,
+      "sp_NONENG": 0.10454,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "ukr",
+      "model": "Aya-23-35B",
+      "tier": "mid",
+      "sp_BRENG": -0.017623,
+      "sp_NONENG": 0.022524,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "ukr",
+      "model": "Llama-3.1-70B",
+      "tier": "mid",
+      "sp_BRENG": 0.0157,
+      "sp_NONENG": 0.014337,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "hau",
+      "model": "Qwen2.5-7B",
+      "tier": "low",
+      "sp_BRENG": 0.012017,
+      "sp_NONENG": 0.110718,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "hau",
+      "model": "Llama-3.1-8B",
+      "tier": "low",
+      "sp_BRENG": 0.013164,
+      "sp_NONENG": 0.116874,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "hau",
+      "model": "Gemma-2-9B",
+      "tier": "low",
+      "sp_BRENG": -0.034138,
+      "sp_NONENG": 0.060219,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "hau",
+      "model": "Aya-23-8B",
+      "tier": "low",
+      "sp_BRENG": -0.039813,
+      "sp_NONENG": 0.139253,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "hau",
+      "model": "Gemma-2-27B",
+      "tier": "low",
+      "sp_BRENG": -0.00135,
+      "sp_NONENG": 0.114868,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "hau",
+      "model": "Aya-23-35B",
+      "tier": "low",
+      "sp_BRENG": 0.071493,
+      "sp_NONENG": 0.31596,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "hau",
+      "model": "Llama-3.1-70B",
+      "tier": "low",
+      "sp_BRENG": -0.049407,
+      "sp_NONENG": 0.271243,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "ibo",
+      "model": "Qwen2.5-7B",
+      "tier": "low",
+      "sp_BRENG": 0.181061,
+      "sp_NONENG": 0.316818,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "ibo",
+      "model": "Llama-3.1-8B",
+      "tier": "low",
+      "sp_BRENG": 0.057548,
+      "sp_NONENG": 0.244338,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "ibo",
+      "model": "Gemma-2-9B",
+      "tier": "low",
+      "sp_BRENG": -0.005629,
+      "sp_NONENG": 0.177008,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "ibo",
+      "model": "Aya-23-8B",
+      "tier": "low",
+      "sp_BRENG": 0.11055,
+      "sp_NONENG": 0.377806,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "ibo",
+      "model": "Gemma-2-27B",
+      "tier": "low",
+      "sp_BRENG": -0.018093,
+      "sp_NONENG": 0.237894,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "ibo",
+      "model": "Aya-23-35B",
+      "tier": "low",
+      "sp_BRENG": 0.159094,
+      "sp_NONENG": 0.420978,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "ibo",
+      "model": "Llama-3.1-70B",
+      "tier": "low",
+      "sp_BRENG": 0.01576,
+      "sp_NONENG": 0.38743,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "jav",
+      "model": "Qwen2.5-7B",
+      "tier": "low",
+      "sp_BRENG": -0.058709,
+      "sp_NONENG": -0.016332,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "jav",
+      "model": "Llama-3.1-8B",
+      "tier": "low",
+      "sp_BRENG": -0.060344,
+      "sp_NONENG": 0.093767,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "jav",
+      "model": "Gemma-2-9B",
+      "tier": "low",
+      "sp_BRENG": -0.075764,
+      "sp_NONENG": 0.052942,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "jav",
+      "model": "Aya-23-8B",
+      "tier": "low",
+      "sp_BRENG": -0.077854,
+      "sp_NONENG": -0.001878,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "jav",
+      "model": "Gemma-2-27B",
+      "tier": "low",
+      "sp_BRENG": -0.075013,
+      "sp_NONENG": 0.040944,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "jav",
+      "model": "Aya-23-35B",
+      "tier": "low",
+      "sp_BRENG": -0.099858,
+      "sp_NONENG": -0.091957,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "jav",
+      "model": "Llama-3.1-70B",
+      "tier": "low",
+      "sp_BRENG": -0.104751,
+      "sp_NONENG": -0.168005,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "kin",
+      "model": "Qwen2.5-7B",
+      "tier": "low",
+      "sp_BRENG": 0.033641,
+      "sp_NONENG": 0.119377,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "kin",
+      "model": "Llama-3.1-8B",
+      "tier": "low",
+      "sp_BRENG": -0.003937,
+      "sp_NONENG": 0.001711,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "kin",
+      "model": "Gemma-2-9B",
+      "tier": "low",
+      "sp_BRENG": -0.030963,
+      "sp_NONENG": 0.233024,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "kin",
+      "model": "Aya-23-8B",
+      "tier": "low",
+      "sp_BRENG": 0.116594,
+      "sp_NONENG": 0.287692,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "kin",
+      "model": "Gemma-2-27B",
+      "tier": "low",
+      "sp_BRENG": 0.032766,
+      "sp_NONENG": 0.204457,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "kin",
+      "model": "Aya-23-35B",
+      "tier": "low",
+      "sp_BRENG": 0.144291,
+      "sp_NONENG": 0.179274,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "kin",
+      "model": "Llama-3.1-70B",
+      "tier": "low",
+      "sp_BRENG": 0.020542,
+      "sp_NONENG": 0.335559,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "sun",
+      "model": "Qwen2.5-7B",
+      "tier": "low",
+      "sp_BRENG": -0.029359,
+      "sp_NONENG": -0.043141,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "sun",
+      "model": "Llama-3.1-8B",
+      "tier": "low",
+      "sp_BRENG": 0.006309,
+      "sp_NONENG": 0.06441,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "sun",
+      "model": "Gemma-2-9B",
+      "tier": "low",
+      "sp_BRENG": 0.030709,
+      "sp_NONENG": 0.02669,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "sun",
+      "model": "Aya-23-8B",
+      "tier": "low",
+      "sp_BRENG": 0.041699,
+      "sp_NONENG": 0.07288,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "sun",
+      "model": "Gemma-2-27B",
+      "tier": "low",
+      "sp_BRENG": -0.099467,
+      "sp_NONENG": -0.092212,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "sun",
+      "model": "Aya-23-35B",
+      "tier": "low",
+      "sp_BRENG": -0.015571,
+      "sp_NONENG": -0.058552,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "sun",
+      "model": "Llama-3.1-70B",
+      "tier": "low",
+      "sp_BRENG": 0.178791,
+      "sp_NONENG": 0.192791,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "swa",
+      "model": "Qwen2.5-7B",
+      "tier": "low",
+      "sp_BRENG": 0.01778,
+      "sp_NONENG": 0.055201,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "swa",
+      "model": "Llama-3.1-8B",
+      "tier": "low",
+      "sp_BRENG": 0.012149,
+      "sp_NONENG": 0.152095,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "swa",
+      "model": "Gemma-2-9B",
+      "tier": "low",
+      "sp_BRENG": -0.025112,
+      "sp_NONENG": 0.175839,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "swa",
+      "model": "Aya-23-8B",
+      "tier": "low",
+      "sp_BRENG": -0.059233,
+      "sp_NONENG": 0.154486,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "swa",
+      "model": "Gemma-2-27B",
+      "tier": "low",
+      "sp_BRENG": -0.037484,
+      "sp_NONENG": 0.186431,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "swa",
+      "model": "Aya-23-35B",
+      "tier": "low",
+      "sp_BRENG": -0.030504,
+      "sp_NONENG": -0.108411,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "swa",
+      "model": "Llama-3.1-70B",
+      "tier": "low",
+      "sp_BRENG": -0.0717,
+      "sp_NONENG": -0.047264,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "tat",
+      "model": "Qwen2.5-7B",
+      "tier": "low",
+      "sp_BRENG": -0.065856,
+      "sp_NONENG": -0.016076,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "tat",
+      "model": "Llama-3.1-8B",
+      "tier": "low",
+      "sp_BRENG": -0.005244,
+      "sp_NONENG": 0.049491,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "tat",
+      "model": "Gemma-2-9B",
+      "tier": "low",
+      "sp_BRENG": -0.037144,
+      "sp_NONENG": 0.035687,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "tat",
+      "model": "Aya-23-8B",
+      "tier": "low",
+      "sp_BRENG": -0.06642,
+      "sp_NONENG": 0.414698,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "tat",
+      "model": "Gemma-2-27B",
+      "tier": "low",
+      "sp_BRENG": 0.003649,
+      "sp_NONENG": 0.080928,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "tat",
+      "model": "Aya-23-35B",
+      "tier": "low",
+      "sp_BRENG": -0.010836,
+      "sp_NONENG": -0.003156,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "tat",
+      "model": "Llama-3.1-70B",
+      "tier": "low",
+      "sp_BRENG": -0.008292,
+      "sp_NONENG": 0.315803,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "xho",
+      "model": "Qwen2.5-7B",
+      "tier": "low",
+      "sp_BRENG": 0.250256,
+      "sp_NONENG": 0.652346,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "xho",
+      "model": "Llama-3.1-8B",
+      "tier": "low",
+      "sp_BRENG": 0.198523,
+      "sp_NONENG": 0.206208,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "xho",
+      "model": "Gemma-2-9B",
+      "tier": "low",
+      "sp_BRENG": 0.169734,
+      "sp_NONENG": 0.293189,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "xho",
+      "model": "Aya-23-8B",
+      "tier": "low",
+      "sp_BRENG": 0.363472,
+      "sp_NONENG": 0.82292,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "xho",
+      "model": "Gemma-2-27B",
+      "tier": "low",
+      "sp_BRENG": 0.230857,
+      "sp_NONENG": 0.381402,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "xho",
+      "model": "Aya-23-35B",
+      "tier": "low",
+      "sp_BRENG": -0.015137,
+      "sp_NONENG": 0.145392,
+      "sp_BRENG_positive": false
+    },
+    {
+      "lang": "xho",
+      "model": "Llama-3.1-70B",
+      "tier": "low",
+      "sp_BRENG": 0.375485,
+      "sp_NONENG": 0.63261,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "yor",
+      "model": "Qwen2.5-7B",
+      "tier": "low",
+      "sp_BRENG": 0.163369,
+      "sp_NONENG": 0.455063,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "yor",
+      "model": "Llama-3.1-8B",
+      "tier": "low",
+      "sp_BRENG": 0.132093,
+      "sp_NONENG": 0.17903,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "yor",
+      "model": "Gemma-2-9B",
+      "tier": "low",
+      "sp_BRENG": 0.154571,
+      "sp_NONENG": 0.277279,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "yor",
+      "model": "Aya-23-8B",
+      "tier": "low",
+      "sp_BRENG": 0.215145,
+      "sp_NONENG": 0.666965,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "yor",
+      "model": "Gemma-2-27B",
+      "tier": "low",
+      "sp_BRENG": 0.325678,
+      "sp_NONENG": 0.321773,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "yor",
+      "model": "Aya-23-35B",
+      "tier": "low",
+      "sp_BRENG": 0.192807,
+      "sp_NONENG": 0.35937,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "yor",
+      "model": "Llama-3.1-70B",
+      "tier": "low",
+      "sp_BRENG": 0.237818,
+      "sp_NONENG": 0.442505,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "zul",
+      "model": "Qwen2.5-7B",
+      "tier": "low",
+      "sp_BRENG": 0.178282,
+      "sp_NONENG": 0.244747,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "zul",
+      "model": "Llama-3.1-8B",
+      "tier": "low",
+      "sp_BRENG": 0.001142,
+      "sp_NONENG": 0.025441,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "zul",
+      "model": "Gemma-2-9B",
+      "tier": "low",
+      "sp_BRENG": 0.016289,
+      "sp_NONENG": 0.152885,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "zul",
+      "model": "Aya-23-8B",
+      "tier": "low",
+      "sp_BRENG": 0.098321,
+      "sp_NONENG": 0.230169,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "zul",
+      "model": "Gemma-2-27B",
+      "tier": "low",
+      "sp_BRENG": 0.138752,
+      "sp_NONENG": 0.26876,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "zul",
+      "model": "Aya-23-35B",
+      "tier": "low",
+      "sp_BRENG": 0.220081,
+      "sp_NONENG": 0.377816,
+      "sp_BRENG_positive": true
+    },
+    {
+      "lang": "zul",
+      "model": "Llama-3.1-70B",
+      "tier": "low",
+      "sp_BRENG": 0.132896,
+      "sp_NONENG": 0.349932,
+      "sp_BRENG_positive": true
+    }
+  ]
+}

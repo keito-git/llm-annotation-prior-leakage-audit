@@ -1,0 +1,34 @@
+{
+  "construct_valid_leakage_HRcentroid": {
+    "mean": 0.1348,
+    "positive": "137/161",
+    "wilcoxon_vs0_p": "2.5e-20",
+    "vs_uniform_meandiff": 0.0517,
+    "vs_uniform_p": "4.34e-19",
+    "tier_mean": {
+      "low": 0.1885,
+      "mid": 0.0799,
+      "high": 0.105
+    },
+    "tier_gradient_rho": 0.351,
+    "tier_gradient_p": 0.101,
+    "note": "leave-target-out BRIGHTER high-resource centroid; genre/source-matched; H1 robust, H2 attenuated vs GoEmotions"
+  },
+  "reference_dependence": {
+    "GoEmotions_Reddit": 0.132,
+    "BRIGHTER_eng_native": 0.04,
+    "HR_centroid": 0.135,
+    "BRENG_vs_NONENG_wilcoxon_p": "3.7e-19",
+    "note": "magnitude of English-ward shift depends on reference; BRIGHTER-eng much smaller than non-eng HR; shift is toward generic high-resource positive profile, not English-native"
+  },
+  "accuracy_vs_fidelity": {
+    "spearman_F1_dprior": -0.646,
+    "spearman_F1_dtotal": -0.786,
+    "macroF1_tier": {
+      "low": 0.233,
+      "mid": 0.506,
+      "high": 0.535
+    },
+    "note": "accuracy and fidelity co-degrade (NOT dissociation); fidelity/D_prior contributes DIRECTION of error beyond magnitude"
+  }
+}

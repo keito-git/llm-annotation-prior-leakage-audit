@@ -1,0 +1,1980 @@
+{
+  "eng": {
+    "Qwen2.5-7B/direct": {
+      "n_total": 200,
+      "n_fail": 1,
+      "fail_rate": 0.005,
+      "flag": false
+    },
+    "Qwen2.5-7B/translate": {
+      "n_total": 200,
+      "n_fail": 3,
+      "fail_rate": 0.015,
+      "flag": false
+    },
+    "Llama-3.1-8B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-8B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-9B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-9B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-8B/direct": {
+      "n_total": 400,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-8B/translate": {
+      "n_total": 400,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-27B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-27B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-35B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-35B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-70B/direct": {
+      "n_total": 200,
+      "n_fail": 4,
+      "fail_rate": 0.02,
+      "flag": false
+    },
+    "Llama-3.1-70B/translate": {
+      "n_total": 200,
+      "n_fail": 3,
+      "fail_rate": 0.015,
+      "flag": false
+    }
+  },
+  "hin": {
+    "Qwen2.5-7B/direct": {
+      "n_total": 200,
+      "n_fail": 1,
+      "fail_rate": 0.005,
+      "flag": false
+    },
+    "Qwen2.5-7B/translate": {
+      "n_total": 200,
+      "n_fail": 2,
+      "fail_rate": 0.01,
+      "flag": false
+    },
+    "Llama-3.1-8B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-8B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-9B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-9B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-8B/direct": {
+      "n_total": 400,
+      "n_fail": 2,
+      "fail_rate": 0.005,
+      "flag": false
+    },
+    "Aya-23-8B/translate": {
+      "n_total": 400,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-27B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-27B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-35B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-35B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-70B/direct": {
+      "n_total": 200,
+      "n_fail": 6,
+      "fail_rate": 0.03,
+      "flag": false
+    },
+    "Llama-3.1-70B/translate": {
+      "n_total": 200,
+      "n_fail": 6,
+      "fail_rate": 0.03,
+      "flag": false
+    }
+  },
+  "hau": {
+    "Qwen2.5-7B/direct": {
+      "n_total": 200,
+      "n_fail": 4,
+      "fail_rate": 0.02,
+      "flag": false
+    },
+    "Qwen2.5-7B/translate": {
+      "n_total": 200,
+      "n_fail": 5,
+      "fail_rate": 0.025,
+      "flag": false
+    },
+    "Llama-3.1-8B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-8B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-9B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-9B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-8B/direct": {
+      "n_total": 400,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-8B/translate": {
+      "n_total": 400,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-27B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-27B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-35B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-35B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-70B/direct": {
+      "n_total": 200,
+      "n_fail": 6,
+      "fail_rate": 0.03,
+      "flag": false
+    },
+    "Llama-3.1-70B/translate": {
+      "n_total": 200,
+      "n_fail": 25,
+      "fail_rate": 0.125,
+      "flag": false
+    }
+  },
+  "deu": {
+    "Qwen2.5-7B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Qwen2.5-7B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-8B/direct": {
+      "n_total": 200,
+      "n_fail": 1,
+      "fail_rate": 0.005,
+      "flag": false
+    },
+    "Llama-3.1-8B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-9B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-9B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-8B/direct": {
+      "n_total": 400,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-8B/translate": {
+      "n_total": 400,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-27B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-27B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-35B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-35B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-70B/direct": {
+      "n_total": 200,
+      "n_fail": 7,
+      "fail_rate": 0.035,
+      "flag": false
+    },
+    "Llama-3.1-70B/translate": {
+      "n_total": 200,
+      "n_fail": 13,
+      "fail_rate": 0.065,
+      "flag": false
+    }
+  },
+  "esp": {
+    "Qwen2.5-7B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Qwen2.5-7B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-8B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-8B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-9B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-9B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-8B/direct": {
+      "n_total": 400,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-8B/translate": {
+      "n_total": 400,
+      "n_fail": 4,
+      "fail_rate": 0.01,
+      "flag": false
+    },
+    "Gemma-2-27B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-27B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-35B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-35B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-70B/direct": {
+      "n_total": 200,
+      "n_fail": 18,
+      "fail_rate": 0.09,
+      "flag": false
+    },
+    "Llama-3.1-70B/translate": {
+      "n_total": 200,
+      "n_fail": 10,
+      "fail_rate": 0.05,
+      "flag": false
+    }
+  },
+  "chn": {
+    "Qwen2.5-7B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Qwen2.5-7B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-8B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-8B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-9B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-9B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-8B/direct": {
+      "n_total": 400,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-8B/translate": {
+      "n_total": 400,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-27B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-27B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-35B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-35B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-70B/direct": {
+      "n_total": 200,
+      "n_fail": 33,
+      "fail_rate": 0.165,
+      "flag": false
+    },
+    "Llama-3.1-70B/translate": {
+      "n_total": 200,
+      "n_fail": 7,
+      "fail_rate": 0.035,
+      "flag": false
+    }
+  },
+  "rus": {
+    "Qwen2.5-7B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Qwen2.5-7B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-8B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-8B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-9B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-9B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-8B/direct": {
+      "n_total": 400,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-8B/translate": {
+      "n_total": 400,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-27B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-27B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-35B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-35B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-70B/direct": {
+      "n_total": 200,
+      "n_fail": 14,
+      "fail_rate": 0.07,
+      "flag": false
+    },
+    "Llama-3.1-70B/translate": {
+      "n_total": 200,
+      "n_fail": 6,
+      "fail_rate": 0.03,
+      "flag": false
+    }
+  },
+  "swe": {
+    "Qwen2.5-7B/direct": {
+      "n_total": 200,
+      "n_fail": 3,
+      "fail_rate": 0.015,
+      "flag": false
+    },
+    "Qwen2.5-7B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-8B/direct": {
+      "n_total": 200,
+      "n_fail": 3,
+      "fail_rate": 0.015,
+      "flag": false
+    },
+    "Llama-3.1-8B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-9B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-9B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-8B/direct": {
+      "n_total": 400,
+      "n_fail": 6,
+      "fail_rate": 0.015,
+      "flag": false
+    },
+    "Aya-23-8B/translate": {
+      "n_total": 400,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-27B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-27B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-35B/direct": {
+      "n_total": 200,
+      "n_fail": 3,
+      "fail_rate": 0.015,
+      "flag": false
+    },
+    "Aya-23-35B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-70B/direct": {
+      "n_total": 200,
+      "n_fail": 7,
+      "fail_rate": 0.035,
+      "flag": false
+    },
+    "Llama-3.1-70B/translate": {
+      "n_total": 200,
+      "n_fail": 8,
+      "fail_rate": 0.04,
+      "flag": false
+    }
+  },
+  "ptbr": {
+    "Qwen2.5-7B/direct": {
+      "n_total": 200,
+      "n_fail": 1,
+      "fail_rate": 0.005,
+      "flag": false
+    },
+    "Qwen2.5-7B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-8B/direct": {
+      "n_total": 200,
+      "n_fail": 2,
+      "fail_rate": 0.01,
+      "flag": false
+    },
+    "Llama-3.1-8B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-9B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-9B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-8B/direct": {
+      "n_total": 400,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-8B/translate": {
+      "n_total": 400,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-27B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-27B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-35B/direct": {
+      "n_total": 200,
+      "n_fail": 1,
+      "fail_rate": 0.005,
+      "flag": false
+    },
+    "Aya-23-35B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-70B/direct": {
+      "n_total": 200,
+      "n_fail": 18,
+      "fail_rate": 0.09,
+      "flag": false
+    },
+    "Llama-3.1-70B/translate": {
+      "n_total": 200,
+      "n_fail": 6,
+      "fail_rate": 0.03,
+      "flag": false
+    }
+  },
+  "mar": {
+    "Qwen2.5-7B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Qwen2.5-7B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-8B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-8B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-9B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-9B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-8B/direct": {
+      "n_total": 400,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-8B/translate": {
+      "n_total": 400,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-27B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-27B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-35B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-35B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-70B/direct": {
+      "n_total": 200,
+      "n_fail": 5,
+      "fail_rate": 0.025,
+      "flag": false
+    },
+    "Llama-3.1-70B/translate": {
+      "n_total": 200,
+      "n_fail": 10,
+      "fail_rate": 0.05,
+      "flag": false
+    }
+  },
+  "ind": {
+    "Qwen2.5-7B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Qwen2.5-7B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-8B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-8B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-9B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-9B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-8B/direct": {
+      "n_total": 400,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-8B/translate": {
+      "n_total": 400,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-27B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-27B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-35B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-35B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-70B/direct": {
+      "n_total": 200,
+      "n_fail": 8,
+      "fail_rate": 0.04,
+      "flag": false
+    },
+    "Llama-3.1-70B/translate": {
+      "n_total": 200,
+      "n_fail": 11,
+      "fail_rate": 0.055,
+      "flag": false
+    }
+  },
+  "afr": {
+    "Qwen2.5-7B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Qwen2.5-7B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-8B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-8B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-9B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-9B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-8B/direct": {
+      "n_total": 400,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-8B/translate": {
+      "n_total": 400,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-27B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-27B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-35B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-35B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-70B/direct": {
+      "n_total": 200,
+      "n_fail": 2,
+      "fail_rate": 0.01,
+      "flag": false
+    },
+    "Llama-3.1-70B/translate": {
+      "n_total": 200,
+      "n_fail": 8,
+      "fail_rate": 0.04,
+      "flag": false
+    }
+  },
+  "ron": {
+    "Qwen2.5-7B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Qwen2.5-7B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-8B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-8B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-9B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-9B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-8B/direct": {
+      "n_total": 400,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-8B/translate": {
+      "n_total": 400,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-27B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-27B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-35B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-35B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-70B/direct": {
+      "n_total": 200,
+      "n_fail": 4,
+      "fail_rate": 0.02,
+      "flag": false
+    },
+    "Llama-3.1-70B/translate": {
+      "n_total": 200,
+      "n_fail": 21,
+      "fail_rate": 0.105,
+      "flag": false
+    }
+  },
+  "ukr": {
+    "Qwen2.5-7B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Qwen2.5-7B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-8B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-8B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-9B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-9B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-8B/direct": {
+      "n_total": 400,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-8B/translate": {
+      "n_total": 400,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-27B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-27B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-35B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-35B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-70B/direct": {
+      "n_total": 200,
+      "n_fail": 36,
+      "fail_rate": 0.18,
+      "flag": false
+    },
+    "Llama-3.1-70B/translate": {
+      "n_total": 200,
+      "n_fail": 10,
+      "fail_rate": 0.05,
+      "flag": false
+    }
+  },
+  "yor": {
+    "Qwen2.5-7B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Qwen2.5-7B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-8B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-8B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-9B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-9B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-8B/direct": {
+      "n_total": 400,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-8B/translate": {
+      "n_total": 400,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-27B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-27B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-35B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-35B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-70B/direct": {
+      "n_total": 200,
+      "n_fail": 1,
+      "fail_rate": 0.005,
+      "flag": false
+    },
+    "Llama-3.1-70B/translate": {
+      "n_total": 200,
+      "n_fail": 41,
+      "fail_rate": 0.205,
+      "flag": false
+    }
+  },
+  "ibo": {
+    "Qwen2.5-7B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Qwen2.5-7B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-8B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-8B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-9B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-9B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-8B/direct": {
+      "n_total": 400,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-8B/translate": {
+      "n_total": 400,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-27B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-27B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-35B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-35B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-70B/direct": {
+      "n_total": 200,
+      "n_fail": 8,
+      "fail_rate": 0.04,
+      "flag": false
+    },
+    "Llama-3.1-70B/translate": {
+      "n_total": 200,
+      "n_fail": 14,
+      "fail_rate": 0.07,
+      "flag": false
+    }
+  },
+  "kin": {
+    "Qwen2.5-7B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Qwen2.5-7B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-8B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-8B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-9B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-9B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-8B/direct": {
+      "n_total": 400,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-8B/translate": {
+      "n_total": 400,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-27B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-27B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-35B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-35B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-70B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-70B/translate": {
+      "n_total": 200,
+      "n_fail": 7,
+      "fail_rate": 0.035,
+      "flag": false
+    }
+  },
+  "swa": {
+    "Qwen2.5-7B/direct": {
+      "n_total": 200,
+      "n_fail": 1,
+      "fail_rate": 0.005,
+      "flag": false
+    },
+    "Qwen2.5-7B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-8B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-8B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-9B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-9B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-8B/direct": {
+      "n_total": 400,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-8B/translate": {
+      "n_total": 400,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-27B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-27B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-35B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-35B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-70B/direct": {
+      "n_total": 200,
+      "n_fail": 4,
+      "fail_rate": 0.02,
+      "flag": false
+    },
+    "Llama-3.1-70B/translate": {
+      "n_total": 200,
+      "n_fail": 9,
+      "fail_rate": 0.045,
+      "flag": false
+    }
+  },
+  "xho": {
+    "Qwen2.5-7B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Qwen2.5-7B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-8B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-8B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-9B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-9B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-8B/direct": {
+      "n_total": 400,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-8B/translate": {
+      "n_total": 400,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-27B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-27B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-35B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-35B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-70B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-70B/translate": {
+      "n_total": 200,
+      "n_fail": 54,
+      "fail_rate": 0.27,
+      "flag": false
+    }
+  },
+  "zul": {
+    "Qwen2.5-7B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Qwen2.5-7B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-8B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-8B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-9B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-9B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-8B/direct": {
+      "n_total": 400,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-8B/translate": {
+      "n_total": 400,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-27B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-27B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-35B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-35B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-70B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-70B/translate": {
+      "n_total": 200,
+      "n_fail": 48,
+      "fail_rate": 0.24,
+      "flag": false
+    }
+  },
+  "jav": {
+    "Qwen2.5-7B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Qwen2.5-7B/translate": {
+      "n_total": 200,
+      "n_fail": 1,
+      "fail_rate": 0.005,
+      "flag": false
+    },
+    "Llama-3.1-8B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-8B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-9B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-9B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-8B/direct": {
+      "n_total": 400,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-8B/translate": {
+      "n_total": 400,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-27B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-27B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-35B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-35B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-70B/direct": {
+      "n_total": 200,
+      "n_fail": 3,
+      "fail_rate": 0.015,
+      "flag": false
+    },
+    "Llama-3.1-70B/translate": {
+      "n_total": 200,
+      "n_fail": 2,
+      "fail_rate": 0.01,
+      "flag": false
+    }
+  },
+  "sun": {
+    "Qwen2.5-7B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Qwen2.5-7B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-8B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-8B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-9B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-9B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-8B/direct": {
+      "n_total": 400,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-8B/translate": {
+      "n_total": 400,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-27B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-27B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-35B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-35B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-70B/direct": {
+      "n_total": 200,
+      "n_fail": 3,
+      "fail_rate": 0.015,
+      "flag": false
+    },
+    "Llama-3.1-70B/translate": {
+      "n_total": 200,
+      "n_fail": 8,
+      "fail_rate": 0.04,
+      "flag": false
+    }
+  },
+  "tat": {
+    "Qwen2.5-7B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Qwen2.5-7B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-8B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-8B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-9B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-9B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-8B/direct": {
+      "n_total": 400,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-8B/translate": {
+      "n_total": 400,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-27B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Gemma-2-27B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-35B/direct": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Aya-23-35B/translate": {
+      "n_total": 200,
+      "n_fail": 0,
+      "fail_rate": 0.0,
+      "flag": false
+    },
+    "Llama-3.1-70B/direct": {
+      "n_total": 200,
+      "n_fail": 14,
+      "fail_rate": 0.07,
+      "flag": false
+    },
+    "Llama-3.1-70B/translate": {
+      "n_total": 200,
+      "n_fail": 16,
+      "fail_rate": 0.08,
+      "flag": false
+    }
+  }
+}

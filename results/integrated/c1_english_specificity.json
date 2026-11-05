@@ -1,0 +1,24 @@
+{
+  "n": 154,
+  "mean": {
+    "sp_EN": 0.13203633783091312,
+    "sp_UNIF": 0.07722159575330849,
+    "sp_NONENG": 0.13556469892989223
+  },
+  "positive": {
+    "sp_EN": 131,
+    "sp_UNIF": 106,
+    "sp_NONENG": 131
+  },
+  "paired_EN_vs_UNIF": {
+    "mean_diff": 0.05481474207760462,
+    "p": 1.3282819103125668e-05,
+    "win": 99
+  },
+  "paired_EN_vs_NONENG": {
+    "mean_diff": -0.003528361098979125,
+    "p": 0.5039254937059083,
+    "win": 68
+  },
+  "cos_EN_UNIF_note": "EN and UNIF reference directions may be collinear; see mean/median"
+}

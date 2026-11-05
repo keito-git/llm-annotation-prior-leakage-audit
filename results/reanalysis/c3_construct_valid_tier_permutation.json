@@ -1,0 +1,574 @@
+{
+  "purpose": "C3: Tier-stratified permutation test under construct-valid (HR centroid) reference, paired with GoEmotions reference results. Addresses Tsuji W5: tier-gradient permutation was only run under GoEmotions reference in the original paper.",
+  "protocol": {
+    "n_permutations": 10000,
+    "seed": 42,
+    "null_model": "random unit vectors on S^5 (rotation null, same as original)",
+    "t_obs_definition": "mean cos(v_total(l,m), v_ref(l)) over pairs in subset",
+    "correction": "Holm-Bonferroni within each reference family",
+    "references": {
+      "goemotions": "p_en_ref.json (GoEmotions Reddit corpus, genre-confounded)",
+      "construct_valid": "leave-target-out BRIGHTER high-resource centroid (same source as test corpus, genre-matched)"
+    }
+  },
+  "key_findings": {
+    "low_tier_all_sig_under_goemotions": true,
+    "low_tier_all_sig_under_hr_centroid": false,
+    "high_tier_any_sig_under_goemotions": true,
+    "high_tier_any_sig_under_hr_centroid": true,
+    "interpretation": "The low-vs-high dichotomy (low-resource: significant across all models; high-resource: non-significant or weakly significant) should be assessed from the paired table. The tier-gradient pattern (low > mid > high) was found non-significant under HR centroid (rho=0.351, p=0.101) in construct_valid_leakage.json."
+  },
+  "paired_table": [
+    {
+      "test": "combined_all",
+      "model": "all",
+      "tier": "all_23",
+      "n_pairs": 161,
+      "goemotions": {
+        "t_obs": 0.43027426254410706,
+        "p_value": 9.999000099990002e-05,
+        "p_adj_holm": 0.0028997100289971005,
+        "significant_adj": true
+      },
+      "construct_valid": {
+        "t_obs": 0.4624174548032605,
+        "p_value": 9.999000099990002e-05,
+        "p_adj_holm": 0.0028997100289971005,
+        "significant_adj": true
+      },
+      "significance_change": "stable_sig"
+    },
+    {
+      "test": "combined_Aya-23-35B",
+      "model": "Aya-23-35B",
+      "tier": "all_23",
+      "n_pairs": 23,
+      "goemotions": {
+        "t_obs": 0.6768315510722062,
+        "p_value": 9.999000099990002e-05,
+        "p_adj_holm": 0.0028997100289971005,
+        "significant_adj": true
+      },
+      "construct_valid": {
+        "t_obs": 0.21954564856629924,
+        "p_value": 0.0057994200579942,
+        "p_adj_holm": 0.0463953604639536,
+        "significant_adj": true
+      },
+      "significance_change": "stable_sig"
+    },
+    {
+      "test": "low_Aya-23-35B",
+      "model": "Aya-23-35B",
+      "tier": "low",
+      "n_pairs": 10,
+      "goemotions": {
+        "t_obs": 0.7871175464327931,
+        "p_value": 9.999000099990002e-05,
+        "p_adj_holm": 0.0028997100289971005,
+        "significant_adj": true
+      },
+      "construct_valid": {
+        "t_obs": 0.1756019893994723,
+        "p_value": 0.0882911708829117,
+        "p_adj_holm": 0.3531646835316468,
+        "significant_adj": false
+      },
+      "significance_change": "go_only"
+    },
+    {
+      "test": "mid_Aya-23-35B",
+      "model": "Aya-23-35B",
+      "tier": "mid",
+      "n_pairs": 6,
+      "goemotions": {
+        "t_obs": 0.5870078363245127,
+        "p_value": 9.999000099990002e-05,
+        "p_adj_holm": 0.0028997100289971005,
+        "significant_adj": true
+      },
+      "construct_valid": {
+        "t_obs": 0.018219295176851877,
+        "p_value": 0.4550544945505449,
+        "p_adj_holm": 0.5327467253274673,
+        "significant_adj": false
+      },
+      "significance_change": "go_only"
+    },
+    {
+      "test": "high_Aya-23-35B",
+      "model": "Aya-23-35B",
+      "tier": "high",
+      "n_pairs": 7,
+      "goemotions": {
+        "t_obs": 0.5962718846265332,
+        "p_value": 9.999000099990002e-05,
+        "p_adj_holm": 0.0028997100289971005,
+        "significant_adj": true
+      },
+      "construct_valid": {
+        "t_obs": 0.4548877502812925,
+        "p_value": 0.0013998600139986002,
+        "p_adj_holm": 0.013998600139986002,
+        "significant_adj": true
+      },
+      "significance_change": "stable_sig"
+    },
+    {
+      "test": "combined_Aya-23-8B",
+      "model": "Aya-23-8B",
+      "tier": "all_23",
+      "n_pairs": 23,
+      "goemotions": {
+        "t_obs": 0.4322101355000111,
+        "p_value": 9.999000099990002e-05,
+        "p_adj_holm": 0.0028997100289971005,
+        "significant_adj": true
+      },
+      "construct_valid": {
+        "t_obs": 0.522878503368868,
+        "p_value": 9.999000099990002e-05,
+        "p_adj_holm": 0.0028997100289971005,
+        "significant_adj": true
+      },
+      "significance_change": "stable_sig"
+    },
+    {
+      "test": "low_Aya-23-8B",
+      "model": "Aya-23-8B",
+      "tier": "low",
+      "n_pairs": 10,
+      "goemotions": {
+        "t_obs": 0.5948047358557457,
+        "p_value": 9.999000099990002e-05,
+        "p_adj_holm": 0.0028997100289971005,
+        "significant_adj": true
+      },
+      "construct_valid": {
+        "t_obs": 0.5950639764144567,
+        "p_value": 9.999000099990002e-05,
+        "p_adj_holm": 0.0028997100289971005,
+        "significant_adj": true
+      },
+      "significance_change": "stable_sig"
+    },
+    {
+      "test": "mid_Aya-23-8B",
+      "model": "Aya-23-8B",
+      "tier": "mid",
+      "n_pairs": 6,
+      "goemotions": {
+        "t_obs": 0.5432151262100994,
+        "p_value": 0.0006999300069993001,
+        "p_adj_holm": 0.007699230076992301,
+        "significant_adj": true
+      },
+      "construct_valid": {
+        "t_obs": 0.6209596905326416,
+        "p_value": 9.999000099990002e-05,
+        "p_adj_holm": 0.0028997100289971005,
+        "significant_adj": true
+      },
+      "significance_change": "stable_sig"
+    },
+    {
+      "test": "high_Aya-23-8B",
+      "model": "Aya-23-8B",
+      "tier": "high",
+      "n_pairs": 7,
+      "goemotions": {
+        "t_obs": 0.10478500009745707,
+        "p_value": 0.25837416258374163,
+        "p_adj_holm": 0.7663233676632337,
+        "significant_adj": false
+      },
+      "construct_valid": {
+        "t_obs": 0.3356868100205069,
+        "p_value": 0.013898610138986101,
+        "p_adj_holm": 0.0694930506949305,
+        "significant_adj": false
+      },
+      "significance_change": "stable_ns"
+    },
+    {
+      "test": "combined_Gemma-2-27B",
+      "model": "Gemma-2-27B",
+      "tier": "all_23",
+      "n_pairs": 23,
+      "goemotions": {
+        "t_obs": 0.4492629449328048,
+        "p_value": 9.999000099990002e-05,
+        "p_adj_holm": 0.0028997100289971005,
+        "significant_adj": true
+      },
+      "construct_valid": {
+        "t_obs": 0.5586348291437965,
+        "p_value": 9.999000099990002e-05,
+        "p_adj_holm": 0.0028997100289971005,
+        "significant_adj": true
+      },
+      "significance_change": "stable_sig"
+    },
+    {
+      "test": "low_Gemma-2-27B",
+      "model": "Gemma-2-27B",
+      "tier": "low",
+      "n_pairs": 10,
+      "goemotions": {
+        "t_obs": 0.6706018179421953,
+        "p_value": 9.999000099990002e-05,
+        "p_adj_holm": 0.0028997100289971005,
+        "significant_adj": true
+      },
+      "construct_valid": {
+        "t_obs": 0.6015394290053921,
+        "p_value": 9.999000099990002e-05,
+        "p_adj_holm": 0.0028997100289971005,
+        "significant_adj": true
+      },
+      "significance_change": "stable_sig"
+    },
+    {
+      "test": "mid_Gemma-2-27B",
+      "model": "Gemma-2-27B",
+      "tier": "mid",
+      "n_pairs": 6,
+      "goemotions": {
+        "t_obs": 0.4410914455274928,
+        "p_value": 0.0037996200379962005,
+        "p_adj_holm": 0.030396960303969604,
+        "significant_adj": true
+      },
+      "construct_valid": {
+        "t_obs": 0.4156354039384981,
+        "p_value": 0.004999500049995001,
+        "p_adj_holm": 0.044995500449955005,
+        "significant_adj": true
+      },
+      "significance_change": "stable_sig"
+    },
+    {
+      "test": "high_Gemma-2-27B",
+      "model": "Gemma-2-27B",
+      "tier": "high",
+      "n_pairs": 7,
+      "goemotions": {
+        "t_obs": 0.1400686972668,
+        "p_value": 0.19158084191580843,
+        "p_adj_holm": 0.7663233676632337,
+        "significant_adj": false
+      },
+      "construct_valid": {
+        "t_obs": 0.6199134795174869,
+        "p_value": 9.999000099990002e-05,
+        "p_adj_holm": 0.0028997100289971005,
+        "significant_adj": true
+      },
+      "significance_change": "hr_only"
+    },
+    {
+      "test": "combined_Gemma-2-9B",
+      "model": "Gemma-2-9B",
+      "tier": "all_23",
+      "n_pairs": 23,
+      "goemotions": {
+        "t_obs": 0.2655211755586898,
+        "p_value": 0.0005999400059994001,
+        "p_adj_holm": 0.007199280071992801,
+        "significant_adj": true
+      },
+      "construct_valid": {
+        "t_obs": 0.6052102007841214,
+        "p_value": 9.999000099990002e-05,
+        "p_adj_holm": 0.0028997100289971005,
+        "significant_adj": true
+      },
+      "significance_change": "stable_sig"
+    },
+    {
+      "test": "low_Gemma-2-9B",
+      "model": "Gemma-2-9B",
+      "tier": "low",
+      "n_pairs": 10,
+      "goemotions": {
+        "t_obs": 0.442880410336229,
+        "p_value": 0.00039996000399960006,
+        "p_adj_holm": 0.005999400059994001,
+        "significant_adj": true
+      },
+      "construct_valid": {
+        "t_obs": 0.6506647206212204,
+        "p_value": 9.999000099990002e-05,
+        "p_adj_holm": 0.0028997100289971005,
+        "significant_adj": true
+      },
+      "significance_change": "stable_sig"
+    },
+    {
+      "test": "mid_Gemma-2-9B",
+      "model": "Gemma-2-9B",
+      "tier": "mid",
+      "n_pairs": 6,
+      "goemotions": {
+        "t_obs": 0.329651610912794,
+        "p_value": 0.022797720227977204,
+        "p_adj_holm": 0.15958404159584041,
+        "significant_adj": false
+      },
+      "construct_valid": {
+        "t_obs": 0.5497609992228306,
+        "p_value": 0.00039996000399960006,
+        "p_adj_holm": 0.004399560043995601,
+        "significant_adj": true
+      },
+      "significance_change": "hr_only"
+    },
+    {
+      "test": "high_Gemma-2-9B",
+      "model": "Gemma-2-9B",
+      "tier": "high",
+      "n_pairs": 7,
+      "goemotions": {
+        "t_obs": -0.0428181044270271,
+        "p_value": 0.6051394860513949,
+        "p_adj_holm": 0.7663233676632337,
+        "significant_adj": false
+      },
+      "construct_valid": {
+        "t_obs": 0.5878030594979435,
+        "p_value": 9.999000099990002e-05,
+        "p_adj_holm": 0.0028997100289971005,
+        "significant_adj": true
+      },
+      "significance_change": "hr_only"
+    },
+    {
+      "test": "combined_Llama-3.1-70B",
+      "model": "Llama-3.1-70B",
+      "tier": "all_23",
+      "n_pairs": 23,
+      "goemotions": {
+        "t_obs": 0.4323732383408251,
+        "p_value": 9.999000099990002e-05,
+        "p_adj_holm": 0.0028997100289971005,
+        "significant_adj": true
+      },
+      "construct_valid": {
+        "t_obs": 0.3382014756046258,
+        "p_value": 9.999000099990002e-05,
+        "p_adj_holm": 0.0028997100289971005,
+        "significant_adj": true
+      },
+      "significance_change": "stable_sig"
+    },
+    {
+      "test": "low_Llama-3.1-70B",
+      "model": "Llama-3.1-70B",
+      "tier": "low",
+      "n_pairs": 10,
+      "goemotions": {
+        "t_obs": 0.35753594516657106,
+        "p_value": 0.001999800019998,
+        "p_adj_holm": 0.01999800019998,
+        "significant_adj": true
+      },
+      "construct_valid": {
+        "t_obs": 0.4325768615157591,
+        "p_value": 0.00019998000199980003,
+        "p_adj_holm": 0.0028997100289971005,
+        "significant_adj": true
+      },
+      "significance_change": "stable_sig"
+    },
+    {
+      "test": "mid_Llama-3.1-70B",
+      "model": "Llama-3.1-70B",
+      "tier": "mid",
+      "n_pairs": 6,
+      "goemotions": {
+        "t_obs": 0.45363731894098563,
+        "p_value": 0.0028997100289971,
+        "p_adj_holm": 0.0260973902609739,
+        "significant_adj": true
+      },
+      "construct_valid": {
+        "t_obs": 0.14888846943186335,
+        "p_value": 0.18718128187181282,
+        "p_adj_holm": 0.5327467253274673,
+        "significant_adj": false
+      },
+      "significance_change": "go_only"
+    },
+    {
+      "test": "high_Llama-3.1-70B",
+      "model": "Llama-3.1-70B",
+      "tier": "high",
+      "n_pairs": 7,
+      "goemotions": {
+        "t_obs": 0.5210573023610502,
+        "p_value": 0.00019998000199980003,
+        "p_adj_holm": 0.0031996800319968005,
+        "significant_adj": true
+      },
+      "construct_valid": {
+        "t_obs": 0.3656477867368035,
+        "p_value": 0.007599240075992401,
+        "p_adj_holm": 0.05319468053194681,
+        "significant_adj": false
+      },
+      "significance_change": "go_only"
+    },
+    {
+      "test": "combined_Llama-3.1-8B",
+      "model": "Llama-3.1-8B",
+      "tier": "all_23",
+      "n_pairs": 23,
+      "goemotions": {
+        "t_obs": 0.38988876356858543,
+        "p_value": 9.999000099990002e-05,
+        "p_adj_holm": 0.0028997100289971005,
+        "significant_adj": true
+      },
+      "construct_valid": {
+        "t_obs": 0.6506961828158448,
+        "p_value": 9.999000099990002e-05,
+        "p_adj_holm": 0.0028997100289971005,
+        "significant_adj": true
+      },
+      "significance_change": "stable_sig"
+    },
+    {
+      "test": "low_Llama-3.1-8B",
+      "model": "Llama-3.1-8B",
+      "tier": "low",
+      "n_pairs": 10,
+      "goemotions": {
+        "t_obs": 0.4448173576311194,
+        "p_value": 0.00039996000399960006,
+        "p_adj_holm": 0.005999400059994001,
+        "significant_adj": true
+      },
+      "construct_valid": {
+        "t_obs": 0.512481535331338,
+        "p_value": 9.999000099990002e-05,
+        "p_adj_holm": 0.0028997100289971005,
+        "significant_adj": true
+      },
+      "significance_change": "stable_sig"
+    },
+    {
+      "test": "mid_Llama-3.1-8B",
+      "model": "Llama-3.1-8B",
+      "tier": "mid",
+      "n_pairs": 6,
+      "goemotions": {
+        "t_obs": 0.5574774871821384,
+        "p_value": 0.0004999500049995,
+        "p_adj_holm": 0.0064993500649935,
+        "significant_adj": true
+      },
+      "construct_valid": {
+        "t_obs": 0.7465667199160774,
+        "p_value": 9.999000099990002e-05,
+        "p_adj_holm": 0.0028997100289971005,
+        "significant_adj": true
+      },
+      "significance_change": "stable_sig"
+    },
+    {
+      "test": "high_Llama-3.1-8B",
+      "model": "Llama-3.1-8B",
+      "tier": "high",
+      "n_pairs": 7,
+      "goemotions": {
+        "t_obs": 0.16777186609620598,
+        "p_value": 0.1476852314768523,
+        "p_adj_holm": 0.7384261573842615,
+        "significant_adj": false
+      },
+      "construct_valid": {
+        "t_obs": 0.7659709331363694,
+        "p_value": 9.999000099990002e-05,
+        "p_adj_holm": 0.0028997100289971005,
+        "significant_adj": true
+      },
+      "significance_change": "hr_only"
+    },
+    {
+      "test": "combined_Qwen2.5-7B",
+      "model": "Qwen2.5-7B",
+      "tier": "all_23",
+      "n_pairs": 23,
+      "goemotions": {
+        "t_obs": 0.3658320288356278,
+        "p_value": 9.999000099990002e-05,
+        "p_adj_holm": 0.0028997100289971005,
+        "significant_adj": true
+      },
+      "construct_valid": {
+        "t_obs": 0.3417553433392686,
+        "p_value": 9.999000099990002e-05,
+        "p_adj_holm": 0.0028997100289971005,
+        "significant_adj": true
+      },
+      "significance_change": "stable_sig"
+    },
+    {
+      "test": "low_Qwen2.5-7B",
+      "model": "Qwen2.5-7B",
+      "tier": "low",
+      "n_pairs": 10,
+      "goemotions": {
+        "t_obs": 0.6218289641556287,
+        "p_value": 9.999000099990002e-05,
+        "p_adj_holm": 0.0028997100289971005,
+        "significant_adj": true
+      },
+      "construct_valid": {
+        "t_obs": 0.30540221034772497,
+        "p_value": 0.0084991500849915,
+        "p_adj_holm": 0.05319468053194681,
+        "significant_adj": false
+      },
+      "significance_change": "go_only"
+    },
+    {
+      "test": "mid_Qwen2.5-7B",
+      "model": "Qwen2.5-7B",
+      "tier": "mid",
+      "n_pairs": 6,
+      "goemotions": {
+        "t_obs": 0.13239879474761382,
+        "p_value": 0.21387861213878612,
+        "p_adj_holm": 0.7663233676632337,
+        "significant_adj": false
+      },
+      "construct_valid": {
+        "t_obs": 0.15352879384855098,
+        "p_value": 0.1775822417758224,
+        "p_adj_holm": 0.5327467253274673,
+        "significant_adj": false
+      },
+      "significance_change": "stable_ns"
+    },
+    {
+      "test": "high_Qwen2.5-7B",
+      "model": "Qwen2.5-7B",
+      "tier": "high",
+      "n_pairs": 7,
+      "goemotions": {
+        "t_obs": 0.20020775045392414,
+        "p_value": 0.10378962103789621,
+        "p_adj_holm": 0.6227377262273772,
+        "significant_adj": false
+      },
+      "construct_valid": {
+        "t_obs": 0.5550254328906605,
+        "p_value": 0.00019998000199980003,
+        "p_adj_holm": 0.0028997100289971005,
+        "significant_adj": true
+      },
+      "significance_change": "hr_only"
+    }
+  ]
+}
