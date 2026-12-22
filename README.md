@@ -1,9 +1,9 @@
-# Dominant-language prior leakage audit for LLM emotion annotation (anonymized for review)
+# Dominant-language prior leakage audit for LLM emotion annotation
 
-This repository accompanies the manuscript *Large Language Models Pull Low-Resource Emotion
-toward a Dominant-Language Prior* (under double-anonymized review). It contains the code,
-the per-text LLM annotation outputs, and the result files behind every number in the
-manuscript.
+This repository accompanies the article *Large Language Models Pull Low-Resource Emotion
+toward a Dominant-Language Prior* by Keito Inoshita and Lisa Shimazu, accepted for
+publication in *Information Processing & Management* (2026). It contains the code, the
+per-text LLM annotation outputs, and the result files behind every number in the article.
 
 ## Contents
 
@@ -50,3 +50,11 @@ original working directory; adjust them if your layout differs). The order is:
 The analysis and revision scripts run on CPU from the stored outputs; only step 2 needs a GPU.
 Environment: Python 3.11, numpy, scipy, pandas, matplotlib, torch, transformers 4.46.3,
 sacrebleu (see `requirements.txt`).
+
+## Citation
+
+If you use this code or these results, please cite:
+
+Keito Inoshita and Lisa Shimazu. Large Language Models Pull Low-Resource Emotion toward a
+Dominant-Language Prior. *Information Processing & Management*, 2026 (accepted for
+publication).
